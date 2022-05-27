@@ -1,5 +1,4 @@
-# MCR Documentation
-This documentation covers video-related workflows in the MCR. 
+Welcome to the River's Edge production team wiki! This documentation covers video-related workflows in the MCR.
 
 ## Contributing
 You can add new files and edit existing files directly in GitHub. If you prefer working locally but aren't familiar with Git, see [using-git.md](using-git.md).
