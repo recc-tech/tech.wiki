@@ -24,8 +24,8 @@
 - [ ] Check cameras and frame shots
 - [ ] Check sound
     - If there is no sound:
-        - Check that the sound USB cable is plugged in
-        - Restart the "Audio IN 1-2" input in vMix
+        - Reset the "Audio IN 1-2" input
+        - Unplug the sound USB cable and plug it back in
 
 # Other
 - [ ] Set up the kids tech
@@ -33,4 +33,3 @@
 	- [ ] Copy the video from the USB to the laptop's desktop and then put the USB back at the sound station
 	- [ ] Once the kids broadcast starts, bring the equipment to the Annex (upstairs, first room on the left)
 	- [ ] Set up the laptop, screen, projector, and speakers
-
