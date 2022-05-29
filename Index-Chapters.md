@@ -3,5 +3,5 @@
 4. Worship
 5. Announcements
 6. Message _(beginning of bumper video)_
-7. Reprise _(or "Worship Reprise")_
+7. Worship Reprise _(or just "Reprise")_
 8. Host Goodbye
