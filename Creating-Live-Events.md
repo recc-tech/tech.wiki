@@ -5,14 +5,14 @@ This guide is meant to structure the creation of new events on BoxCast and Churc
 2. Create events for the kids service.
 	1. Name the event `Kids Connection LIVE: [date]`. The `[date]` will automatically be replaced by the date of the event.
 	2. Make the event recurring on a weekly basis
-	3. Set the start time to 10:00 and the end time to 10:25.
+	3. Set the start time to 10:00 AM and the end time to 10:25 AM.
 	4. Set the video quality to 1080p @30fps.
 	5. Set the source to "Primary RECC Stream."
 	6. Check the "Enable Live-Only" box.
 3. Create events for the main service.
 	1. Name the event `Sunday Gathering LIVE: [date]`. The `[date]` will automatically be replaced by the date of the event.
 	2. Make the event recurring on a weekly basis
-	3. Set the start time to 10:25 and the end time to 11:40.
+	3. Set the start time to 10:25 AM and the end time to 12:00 PM.
 	4. Set the video quality to 1080p @30fps.
 	5. Set the source to "Primary RECC Stream."
 4. The events should now be visible in the BoxCast dashboard.
