@@ -18,6 +18,7 @@
 - [ ] Set up and test triggers for kids countdown and video
 	- [ ] Set up a trigger on the kids countdown loop that fades to the kids video for this week
 	- [ ] Set up a trigger on the kids video that fades to the pre-stream title loop
+        - [ ] Test the triggers by playing the countdown loop (skip to a few seconds before the end)
 	- Once the triggers are set up and tested, you'll be able to set up the kids tech while the videos are being broadcast
 - [ ] Restart all videos and loops
 	- Do this _after_ testing the triggers so that you don't forget to reset those videos
