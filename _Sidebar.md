@@ -5,6 +5,8 @@
 Articles that cover the visuals workflow
 
 ## Setting Up Events
+Procedural articles on how to configure live streaming events for delivery to endpoints
+
 - [[Creating Live Events|Creating Live Events]]
 - [[Creating Rebroadcasts|Creating Rebroadcasts]]
 
