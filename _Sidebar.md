@@ -2,6 +2,8 @@
 - [[Git Overview|Git Overview]]
 
 # MCR Visuals
+Articles that cover the visuals workflow in the MCR
+
 ## Setting Up Events
 - [[Creating Live Events|Creating Live Events]]
 - [[Creating Rebroadcasts|Creating Rebroadcasts]]
@@ -12,4 +14,6 @@
 - [[Index Chapters|Index Chapters]]
 
 # MCR Sound
+Articles that cover the sound mixing workflow in the MCR
+
 ## Set Up
