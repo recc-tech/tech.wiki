@@ -10,7 +10,9 @@ Procedural articles on how to configure live streaming events for delivery to en
 - [[Creating Live Events|Creating Live Events]]
 - [[Creating Rebroadcasts|Creating Rebroadcasts]]
 
-## Video Checklists
+## Checklists
+Pre- and post-gathering checklists
+
 - [[Video Setup|Video Setup Checklist]]
 - [[Video Teardown|Video Teardown Checklist]]
 - [[Index Chapters|Index Chapters]]
