@@ -16,6 +16,7 @@ Pre- and post-gathering checklists
 - [[Video Setup|Video Setup Checklist]]
 - [[Video Teardown|Video Teardown Checklist]]
 - [[Index Chapters|Index Chapters]]
+- [[Editing Captions|Editing Captions]]
 
 # MCR Sound
 Articles that cover the sound mixing
