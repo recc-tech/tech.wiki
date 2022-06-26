@@ -1,7 +1,7 @@
 # BoxCast
 - [ ] Stop the broadcast
 - [ ] Start generating captions
-- [ ] Create a new event for each rebroadcast (13:00, 15:00, 17:00)
+- [ ] Create a new event for each rebroadcast (13:00, 17:00, 19:00)
 - [ ] Upload recording to Vimeo
     - [ ] On the original broadcast, go to Download or Export Recording > Vimeo
     - [ ] Go to Vimeo and rename the recording
