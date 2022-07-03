@@ -2,16 +2,16 @@
 - [[Git Overview|Git Overview]]
 
 # MCR Visuals
-Articles that cover the visuals workflow
+_Articles that cover the visuals workflow_
 
-## Setting Up Events
-Procedural articles on how to configure live streaming events for delivery to endpoints
+### Setting Up Events
+_Procedural articles on how to configure live streaming events for delivery to endpoints_
 
 - [[Creating Live Events|Creating Live Events]]
 - [[Creating Rebroadcasts|Creating Rebroadcasts]]
 
-## Checklists
-Pre- and post-gathering checklists
+### Checklists
+_Pre- and post-gathering checklists_
 
 - [[Video Setup|Video Setup Checklist]]
 - [[Video Teardown|Video Teardown Checklist]]
@@ -19,6 +19,6 @@ Pre- and post-gathering checklists
 - [[Editing Captions|Editing Captions]]
 
 # MCR Sound
-Articles that cover the sound mixing
+_Articles that cover the sound mixing_
 
-## Set Up
+### Set Up
