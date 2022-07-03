@@ -4,13 +4,13 @@
 # MCR Visuals
 _Articles that cover the visuals workflow_
 
-### Setting Up Events
+## Setting Up Events
 _Procedural articles on how to configure live streaming events for delivery to endpoints_
 
 - [[Creating Live Events|Creating Live Events]]
 - [[Creating Rebroadcasts|Creating Rebroadcasts]]
 
-### Checklists
+## Checklists
 _Pre- and post-gathering checklists_
 
 - [[Video Setup|Video Setup Checklist]]
@@ -21,4 +21,4 @@ _Pre- and post-gathering checklists_
 # MCR Sound
 _Articles that cover the sound mixing_
 
-### Set Up
+## Set Up
