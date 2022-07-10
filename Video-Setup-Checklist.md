@@ -7,6 +7,7 @@
 - [ ] Copy the sermon notes to the event (if they were on Planning Center Online)
 
 # vMix
+- [ ] Open last week's preset
 - [ ] Update titles
 - [ ] Import videos
     - You can drag the videos directly from File Explorer into the "Videos" category
