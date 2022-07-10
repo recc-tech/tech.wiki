@@ -1,6 +1,5 @@
 # Planning Center Online
 - [ ] Download kids video and move to `D:\Users\Tech\Documents\vMix Assets\By Service`
-- [ ] Download bumper videos if they're new (just in case) and move to `D:\Users\Tech\Documents\vMix Assets\By Service`
 - [ ] Download sermon notes (if they're present)
 
 # Church Online Platform
