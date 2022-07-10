@@ -21,4 +21,7 @@ _Pre- and post-gathering checklists_
 # MCR Sound
 _Articles that cover the sound mixing_
 
-## Set Up
+## Checklists
+_Pre- and post-gathering checklists_
+
+- [[Sound Setup|Sound Setup Checklist]]
