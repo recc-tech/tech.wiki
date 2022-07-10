@@ -8,6 +8,7 @@
 
 # vMix
 - [ ] Open last week's preset
+- [ ] Turn on both monitors and turn on the external output
 - [ ] Update titles
 - [ ] Import videos
     - You can drag the videos directly from File Explorer into the "Videos" category
