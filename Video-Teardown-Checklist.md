@@ -15,7 +15,7 @@
         >
         > Don't forget to publish the captions before leaving the page
     - [ ] Remove captions during worship
-        - A script is available to speed up this process. See the article on [[editing captions|Editing Captions]] for details
+        - See the article on [[editing captions|Editing Captions]] for details
 
 # vMix
 - [ ] Save preset as a new file
