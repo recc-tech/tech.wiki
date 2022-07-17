@@ -12,7 +12,7 @@
 - [ ] Open last week's preset
 - [ ] Turn on both monitors and turn on the external output
 - [ ] Update titles
-- [ ] Import videos
+- [ ] Import videos and delete the previous week's kids video
     - You can drag the videos directly from File Explorer into the "Videos" category
 - [ ] Set up and test triggers for kids countdown and video
     - [ ] Set up a trigger on the kids countdown loop that fades to the kids video for this week
