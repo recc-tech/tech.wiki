@@ -25,3 +25,4 @@ _Articles that cover the sound mixing_
 _Pre- and post-gathering checklists_
 
 - [[Sound Setup|Sound Setup Checklist]]
+- [[Sound Teardown|Sound Teardown Checklist]]
