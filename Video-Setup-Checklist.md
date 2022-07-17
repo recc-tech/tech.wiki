@@ -1,6 +1,9 @@
 # Planning Center Online
 - [ ] Download kids video and move to `D:\Users\Tech\Documents\vMix Assets\By Service`
 - [ ] Download sermon notes (if they're present)
+    > :warning: Pay attention to the "Additional Services" section at the end.
+    > - For the main event, uncheck every other service.
+    > - For the rebroadcasts, check all the other rebroadcasts on the same date but uncheck everything else.
 
 # Church Online Platform
 - [ ] Copy the sermon notes to the event (if they were on Planning Center Online)
