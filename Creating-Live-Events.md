@@ -22,6 +22,10 @@ This is the event creation page on the BoxCast platform. It will default to the 
 
 9. Set Broadcast Type to **Public**.
 10. Ignore Destinations and Overlays. The Kid's programming is provided by a third-party who only permits streaming their content to our website. 
+
+> :warning: __Important!__  \
+> Facebook, YouTube, and any other stream destination should only be active for the event that will primarily feature original content. Do ___not___ add them for any event that primarily features copyrighted content. The copyright holders will typically only allow us to stream such content to our own website.  
+
 11. Toggle **Show Advanced Settings**.
 12. Toggle **Enable Live-Only**. This will disable a cloud recording of the event on the BoxCast platform. 
 
@@ -41,8 +45,6 @@ This is the event creation page on the BoxCast platform. It will default to the 
 	5. Set the source to "Primary RECC Stream."
 4. The events should now be visible in the BoxCast dashboard.
 
-> :warning: __Important!__  \
-> Facebook, YouTube, and any other destinations should only be added for the event that will contain the Sunday Gathering content. Do ___not___ add them for any event thay contains Children's Ministry content. This is due to a licensing conflict. The copyright holders only allow us to stream such content to our own website. 
 
 > :warning: __Important!__  \
 > Do ___not___ check the "Enable Live-Only" box when creating this kind of event. If you enable that option, BoxCast will not record the event as the broadcast progresses. The upshot will be that you will have to upload a local recording, BoxCast will have to transcode this recording, and it will take much longer to set up the rebroadcasts. For example, it will take approximately 20 minutes to upload a local recording, and as transcoding is a 1:1 process it will take at least as long as the local recording's file length for it to be ready for rebroadcast. This may result in you missing the first rebroadcast time slot. The same will go for the Vimeo upload. 
