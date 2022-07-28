@@ -1,6 +1,6 @@
 # Introduction
 
-This guide is meant to structure the creation of new events on BoxCast and Church Online Platform. If you would like to create new events for __rebroadcast-type events__, see the guide for [[creating rebroadcasts|Creating Rebroadcasts]].
+This article is meant to structure the creation of new events on BoxCast and Church Online Platform. If you would like to create new events for __rebroadcast-type events__, see the article for [[creating rebroadcasts|Creating Rebroadcasts]].
 
 # BoxCast
 1. Navigate to "Schedule a Broadcast." This is found in the sidebar, underneath "Dashboard."
