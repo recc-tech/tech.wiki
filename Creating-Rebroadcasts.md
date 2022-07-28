@@ -1,7 +1,7 @@
 # Introduction
 This guide is meant to structure the creation of rebroadcasts of past events. To create a live event, see the guide on [[creating live events|Creating Live Events]].
 
-# Method 1: Create a rebroadcast _from_ a past broadcast
+# Create a rebroadcast from a past broadcast
 
 1. Navigate to Dashboard > Past Broadcasts.
 
@@ -16,9 +16,9 @@ This guide is meant to structure the creation of rebroadcasts of past events. To
 > :warning: **Note** \
 > If the **Re-Broadcast (Simulated Live)** button is missing, this implies that the cloud recording is still processing. The button should appear shortly. 
 
-5. Enter a broadcast name. Follow the convention: "<EventName> Rebroadcast: <Date>" (e.g. `Sunday Gathering Rebroadcast: July 24, 2022`).
+5. Enter a broadcast name. **Follow the convention**: "[EventName] Rebroadcast: [Date]" (e.g. `Sunday Gathering Rebroadcast: July 24, 2022`).
 6. Ignore the Description and Preview Image elements. 
-7. Set a Start Date. Typically, this will be the same day the live event occurred, but later in the day.
+7. Set a Start Date. Typically, this will be the same day the live event occurred.
 8. Set a Start Time. Presently, our rebroadcast time slots for Sunday morning events are: `1:00 PM, 5:00 PM, 7:00 PM`. 
 
 ![BOX Interface 11](https://user-images.githubusercontent.com/43655839/181644361-da099d3e-3b70-4ffb-80f5-fe4aa84cff6f.png)
