@@ -5,7 +5,7 @@
 - [[Glossary|Glossary]]
 
 ## 🖥️ MCR Visuals 
-_Articles that cover the MCR Visuals workflow_
+_Articles that cover the MCR visuals workflow_
 
 ### 🖥️ Setting Up Events
 _Procedural articles on how to configure live streaming events for delivery to endpoints_
