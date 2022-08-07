@@ -33,3 +33,4 @@
     - [ ] Copy the video from the USB to the laptop's desktop and then put the USB back at the sound station
     - [ ] Once the kids broadcast starts, bring the equipment to the Annex (upstairs, first room on the left)
     - [ ] Set up the laptop, screen, projector, and speakers
+        - Use the account `Tech`. The password should be written on a sticky note on the laptop. If for some reason you need the security questions, the answers are all "Montreal".
