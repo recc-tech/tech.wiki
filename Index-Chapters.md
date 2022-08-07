@@ -13,3 +13,4 @@
 * Baptism
 * Child Dedication
 * Communion
+* Prayer Requests
