@@ -29,4 +29,4 @@
 
 # Other
 - [ ] Set up the kids tech
-    - See the [[kids A/V setup checklist|Kids AV Setup]]
+    - See the [[kids AV setup checklist|Kids AV Setup]]
