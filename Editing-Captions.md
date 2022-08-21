@@ -4,7 +4,6 @@ This article outlines the process for editing auto-generated captions.
 >
 > Before you do any local work, review the low-confidence cues in BoxCast and publish the captions.
 
-# Downloading the captions
 - Go to the live broadcast (Dashboard > Past Broadcasts) and open the Captions tab
 - Download the captions as a WebVTT file (.vtt) and move the file to `D:\Users\Tech\Documents\Captions\`
 - Open a terminal and run the caption editing script (`scripts/captions/edit_captions.py`)
