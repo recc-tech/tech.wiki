@@ -1,6 +1,7 @@
 # Planning Center Online
-- [ ] Download kids video and move to `D:\Users\Tech\Documents\vMix Assets\By Service`
+- [ ] Download kids video
 - [ ] Download sermon notes (if they're present)
+- [ ] Move the downloaded files to `D:\Users\Tech\Documents\vMix Assets\By Service\YYYY-MM-DD`, where `YYYY-MM-DD` is the current date
 
 # Church Online Platform
 - [ ] Copy the sermon notes to the event (if they were on Planning Center Online)
