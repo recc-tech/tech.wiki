@@ -7,6 +7,9 @@ This article outlines the process for editing auto-generated captions.
 - Go to the live broadcast (Dashboard > Past Broadcasts) and open the Captions tab
 - Download the captions as a WebVTT file (.vtt) and move the file to `D:\Users\Tech\Documents\Captions\YYYY-MM-DD` (where `YYYY-MM-DD` is the current date)
 - Open a terminal and run the caption editing script (`scripts/captions/edit_captions.py`)
+    > :warning: Note
+    >
+    > File Explorer tends to open the folder from the previous week by default. Make sure you have the correct file.
     - _NOTE_: For some reason, the file select dialog tends to open behind the terminal
     - _NOTE_: The script includes a step for removing captions during workship (since there are already lyrics). However, you might find it easier and quicker to open the VTT file in a text editor (like Notepad++) and remove the captions yourself. (There is no need to renumber the captions, just delete the unnecessary ones.)
     - See the caption timestamps in BoxCast by pressing "Edit Captions"
