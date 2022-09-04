@@ -14,7 +14,7 @@
         > :warning: :warning: Very Important :warning: :warning:
         >
         > Don't forget to publish the captions before leaving the page
-    - [ ] Remove captions during worship
+    - [ ] Remove captions during worship and do some simple spelling checks
         - See the article on [[editing captions|Editing Captions]] for details
 
 # vMix
