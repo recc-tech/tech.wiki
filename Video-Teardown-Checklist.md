@@ -16,6 +16,8 @@
         > Don't forget to publish the captions before leaving the page
     - [ ] Remove captions during worship and do some simple spelling checks
         - See the article on [[editing captions|Editing Captions]] for details
+    - [ ] Upload the captions to BoxCast
+    - [ ] Upload the captions to Vimeo
 
 # vMix
 - [ ] Save preset as a new file
