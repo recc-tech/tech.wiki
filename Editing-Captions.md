@@ -13,4 +13,12 @@ This article outlines the process for editing auto-generated captions.
     - _NOTE_: For some reason, the file select dialog tends to open behind the terminal
     - _NOTE_: The script includes a step for removing captions during workship (since there are already lyrics). However, you might find it easier and quicker to open the VTT file in a text editor (like Notepad++) and remove the captions yourself. (There is no need to renumber the captions, just delete the unnecessary ones.)
     - See the caption timestamps in BoxCast by pressing "Edit Captions"
-- An edited WebVTT file will be generated in the same directory as the input file. Upload this to BoxCast by pressing the gear icon at the top right and selecting "Replace Captions with WebVTT File"
+- An edited WebVTT file will be generated in the same directory as the input file.
+    - Upload the file to BoxCast:
+        - Press the gear icon at the top right
+        - Select "Replace Captions with WebVTT File"
+    - Upload the file to Vimeo:
+        - From the video manager page, select the video for which to upload captions
+        - Press the `[CC]` button at the far right-hand side of the page (not the one at the bottom right corner of the video player)
+        - Go to the "Settings" tab
+        - Press "New file" (the `(+)` icon next to "My uploads") and select the VTT file
