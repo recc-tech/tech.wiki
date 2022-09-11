@@ -17,33 +17,34 @@
 
 </aside>
 
-![20220703_115831.jpg](Visuals%20Guide%20to%20using%20Pro%20Presenter%2090a1e387fe884e3fbdd6274cfc0ba4b9/20220703_115831.jpg)
+![20220703_115831](https://user-images.githubusercontent.com/43655839/189537283-0ac7c75a-39c2-4aef-926f-21068a51072a.jpg)
 
 ## Step 2 - Opening Planning Center to check the service plan
 
 - Open Safari 🧭 browser, and navigate to the search bar. PCO (a little green icon), should appear as a favourite.
     
-    ![20220703_120116.jpg](Visuals%20Guide%20to%20using%20Pro%20Presenter%2090a1e387fe884e3fbdd6274cfc0ba4b9/20220703_120116.jpg)
+![20220703_115839](https://user-images.githubusercontent.com/43655839/189537363-de11de59-faef-419a-8782-04684ce8493d.jpg)
+
     
     - Upon opening the site, you’ll want to get to this week’s plan. There’s a few ways to do this
         - navigate to view master calendar 🗓️ as shown below
         
     
-    ![20220703_120210.jpg](Visuals%20Guide%20to%20using%20Pro%20Presenter%2090a1e387fe884e3fbdd6274cfc0ba4b9/20220703_120210.jpg)
+![20220703_120210](https://user-images.githubusercontent.com/43655839/189537423-cbb7102c-919d-44c2-ba73-11fd847b8d34.jpg)
     
 
 - Find today’s date and click on the Service Times to reveal the week’s plan.
 
-![20220703_120236.jpg](Visuals%20Guide%20to%20using%20Pro%20Presenter%2090a1e387fe884e3fbdd6274cfc0ba4b9/20220703_120236.jpg)
+![20220703_120236](https://user-images.githubusercontent.com/43655839/189537480-42c66936-864f-41ac-8ae2-9deda73e4625.jpg)
 
 - From there, you’ll be re-directed to the main page of the plan. This is what you’ll use as reference when building the playlist in Pro Presenter.
 
-![20220703_120307.jpg](Visuals%20Guide%20to%20using%20Pro%20Presenter%2090a1e387fe884e3fbdd6274cfc0ba4b9/20220703_120307.jpg)
+![20220703_120307](https://user-images.githubusercontent.com/43655839/189537490-ca8a3867-788f-44e1-b27e-10a3f4f8d502.jpg)
 
 - In the center of the page, you’ll find the Plan Layout/Order. This is will tell you everything you need to add to the playlist in Pro Presenter.
     - On the left hand side, you’ll find the Files that you can download directly by hovering over with the cursor 🖱️ and pressing the download arrow ⬇️
 
-![20220703_120321.jpg](Visuals%20Guide%20to%20using%20Pro%20Presenter%2090a1e387fe884e3fbdd6274cfc0ba4b9/20220703_120321.jpg)
+![Uploading 20220703_120321.jpg…]()
 
 - Scroll down the page to view more of the plan. You can look at the headers above which separate the plan into different categories (e.g MESSAGE with scripture verses underneath)
 
