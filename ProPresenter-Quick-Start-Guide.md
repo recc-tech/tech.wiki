@@ -44,24 +44,24 @@
 - In the center of the page, you’ll find the Plan Layout/Order. This is will tell you everything you need to add to the playlist in Pro Presenter.
     - On the left hand side, you’ll find the Files that you can download directly by hovering over with the cursor 🖱️ and pressing the download arrow ⬇️
 
-![Uploading 20220703_120321.jpg…]()
+![20220703_120321](https://user-images.githubusercontent.com/43655839/189537781-385359a8-b025-43b4-a4fd-c566e702f7e3.jpg)
 
 - Scroll down the page to view more of the plan. You can look at the headers above which separate the plan into different categories (e.g MESSAGE with scripture verses underneath)
 
-![20220703_120356.jpg](Visuals%20Guide%20to%20using%20Pro%20Presenter%2090a1e387fe884e3fbdd6274cfc0ba4b9/20220703_120356.jpg)
+![20220703_120356](https://user-images.githubusercontent.com/43655839/189537908-b18b968f-b983-491b-868d-5042a8d12192.jpg)
 
 ## Step 3 - Downloading Files into Pro Presenter
 
 - After checking the plan on Planning Center, download any new assets that are missing from the previous week.
 - Open your downloads folder 📁 on the computer. If you bring your mouse down to the bottom of the screen, the mac dock will appear. Click on the finder guy and you’ll open the file explorer 📁
 
-![Apple-Mac-OS-Dock-untere-Leiste.jpg](Visuals%20Guide%20to%20using%20Pro%20Presenter%2090a1e387fe884e3fbdd6274cfc0ba4b9/Apple-Mac-OS-Dock-untere-Leiste.jpg)
+![Apple-Mac-OS-Dock-untere-Leiste](https://user-images.githubusercontent.com/43655839/189538020-67a4cecd-5830-47f0-b28c-e6c3e708e17b.jpg)
 
-![ezgif.com-gif-maker (1).jpg](Visuals%20Guide%20to%20using%20Pro%20Presenter%2090a1e387fe884e3fbdd6274cfc0ba4b9/ezgif.com-gif-maker_(1).jpg)
+![ezgif com-gif-maker_(1)](https://user-images.githubusercontent.com/43655839/189538025-d24d283e-93f1-45eb-a822-d796cee5077e.jpg)
 
 - The Downloads folder 📁 should open by default. You should notice the new files you downloaded, which can drag and drop directly into Pro Presenter
 
-![where-downloads-folder-mac5-610x429.jpg](Visuals%20Guide%20to%20using%20Pro%20Presenter%2090a1e387fe884e3fbdd6274cfc0ba4b9/where-downloads-folder-mac5-610x429.jpg)
+![where-downloads-folder-mac5-610x429](https://user-images.githubusercontent.com/43655839/189538323-3105bc05-379b-4eaa-9362-ce1efe734436.jpg)
 
 <aside>
 💡 Note: We technically shouldn’t be using the downloads folder to host all of our assets since it could be cleared accidentally. We will be looking to store the images into a separate directory in the future, but this is a much simpler way of doing things for now. Please be extra mindful when dragging and dropping things from the downloads folder and to not delete anything unintentionally!
@@ -70,7 +70,7 @@
 
 - Here is an overview of the Pro Presenter layout
 
-![Screenshot 2022-07-06 212818.png](Visuals%20Guide%20to%20using%20Pro%20Presenter%2090a1e387fe884e3fbdd6274cfc0ba4b9/Screenshot_2022-07-06_212818.png)
+![Screenshot_2022-07-06_212818](https://user-images.githubusercontent.com/43655839/189538446-2ba97bd1-0f05-4f21-ac8d-b49ff2a866fa.png)
 
 - On the lower left hand side, you have the playlist contents. They have all been divided into categories, just like the layout on planning center
     - Think of each as their own presentation. Each one can be edited individually
@@ -80,8 +80,8 @@
     
     </aside>
     
+![20220703_115839](https://user-images.githubusercontent.com/43655839/189538520-52b0709b-e9a2-4af2-a834-243d7d804dd4.jpg)
 
-![20220703_115839.jpg](Visuals%20Guide%20to%20using%20Pro%20Presenter%2090a1e387fe884e3fbdd6274cfc0ba4b9/20220703_115839.jpg)
 
 ## Step 4 - Editing the playlist
 
@@ -92,12 +92,14 @@
 
 1. Start by checking the walk-in slides on PCO. 
     
-    ![Untitled](Visuals%20Guide%20to%20using%20Pro%20Presenter%2090a1e387fe884e3fbdd6274cfc0ba4b9/Untitled.png)
+![Untitled](https://user-images.githubusercontent.com/43655839/189538547-3a47faa7-6556-4e2d-9724-69a65fbb1dca.png)
+
     
 2. Drag and drop any new slides into the rotating announcements in Pro Presenter
+
 3. Right click on all new slides and select “go to next timer”. Press OK with the default settings
     
-    ![20220703_124746.jpg](Visuals%20Guide%20to%20using%20Pro%20Presenter%2090a1e387fe884e3fbdd6274cfc0ba4b9/20220703_124746.jpg)
+![20220703_124746](https://user-images.githubusercontent.com/43655839/189538689-abdbce44-a4e8-4f50-a613-020c01e1fcc4.jpg)
     
 
 <aside>
@@ -119,11 +121,11 @@
 
 1. Start by checking the song list on PCO. There are usually 3 songs in the beginning, and 1 reprisal at the end. 
     
-    ![Untitled](Visuals%20Guide%20to%20using%20Pro%20Presenter%2090a1e387fe884e3fbdd6274cfc0ba4b9/Untitled%201.png)
+![Untitled 1](https://user-images.githubusercontent.com/43655839/189538745-77eba7d7-66ee-4db8-880d-39dd39331543.png)
     
 2. In most cases, the songs have already been previously created and are stored in the Pro Presenter library. You can easily find them with the search tool 🔍 and add them directly to the playlist. Just type in the name of the song, and it should appear!
 
-![20220703_124547.jpg](Visuals%20Guide%20to%20using%20Pro%20Presenter%2090a1e387fe884e3fbdd6274cfc0ba4b9/20220703_124547.jpg)
+![20220703_124547](https://user-images.githubusercontent.com/43655839/189538803-7623e7a7-5dc3-4e16-90ef-ce92c8593ad9.jpg)
 
 1. If you’d like to make any changes to the worship background, you can do so by right clicking on the background and selecting inspector. 
 
