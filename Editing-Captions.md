@@ -22,3 +22,4 @@ This article outlines the process for editing auto-generated captions.
         - Press the `[CC]` button at the far right-hand side of the page (not the one at the bottom right corner of the video player)
         - Go to the "Settings" tab
         - Press "New file" (the `(+)` icon next to "My uploads") and select the VTT file
+        - Make sure the new captions are enabled
