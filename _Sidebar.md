@@ -35,4 +35,4 @@ _Pre- and post-gathering checklists_
 
 ### ProPresenter 7
 
-- [[ProPresenter Quick Start Guide][ProPresenter Quick Start Guide]]
+- [[ProPresenter Quick Start Guide|ProPresenter Quick Start Guide]]
