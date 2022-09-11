@@ -30,3 +30,9 @@ _Pre- and post-gathering checklists_
 
 - [[Sound Setup|Sound Setup Checklist]]
 - [[Sound Teardown|Sound Teardown Checklist]]
+
+## 💻 FOH Visuals
+
+### ProPresenter 7
+
+- [[ProPresenter Quick Start Guide][ProPresenter Quick Start Guide]]
