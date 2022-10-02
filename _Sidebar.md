@@ -17,7 +17,6 @@ _Procedural articles on how to configure live streaming events for delivery to e
 _Pre- and post-gathering checklists_
 
 - [[Video Setup|Video Setup Checklist]]
-    - [[Kids AV Setup|Kids AV Setup]]
 - [[Video Teardown|Video Teardown Checklist]]
     - [[Index Chapters|Index Chapters]]
     - [[Editing Captions|Editing Captions]]
