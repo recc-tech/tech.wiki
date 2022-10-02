@@ -4,6 +4,9 @@
 - [[Git Overview|Git Overview]]
 - [[Glossary|Glossary]]
 
+## ✅ Checklists
+_Setup and teardown checklists should be available as issues each Sunday. The checklist templates can be found in the main repository at `/checklists` and the workflow code is in `/.github/workflows`._
+
 ## 🖥️ MCR Visuals 
 _Articles that cover the MCR visuals workflow_
 
