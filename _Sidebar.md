@@ -5,7 +5,7 @@
 - [[Glossary|Glossary]]
 
 ## ✅ Checklists
-_Setup and teardown checklists should be available as issues each Sunday. The checklist templates can be found in the main repository at `/checklists` and the workflow code is in `/.github/workflows`._
+_Setup and teardown checklists should be available as issues each Sunday. The checklist templates can be found in the main repository at `/checklists` and the GitHub Actions workflow is in `/.github/workflows`._
 
 ## 🖥️ MCR Visuals 
 _Articles that cover the MCR visuals workflow_
@@ -17,21 +17,15 @@ _Procedural articles on how to configure live streaming events for delivery to e
 - [[Creating Rebroadcasts|Creating Rebroadcasts]]
 
 ### 🖥️ Checklists
-_Pre- and post-gathering checklists_
+_Details for checklists_
 
-- [[Video Setup|Video Setup Checklist]]
-- [[Video Teardown|Video Teardown Checklist]]
-    - [[Index Chapters|Index Chapters]]
-    - [[Editing Captions|Editing Captions]]
+- [[Index Chapters|Index Chapters]]
+- [[Editing Captions|Editing Captions]]
 
 ## 🎧 MCR Sound
 _Articles that cover MCR sound mixing for livestream_
 
-### 🎧 Checklists
-_Pre- and post-gathering checklists_
-
-- [[Sound Setup|Sound Setup Checklist]]
-- [[Sound Teardown|Sound Teardown Checklist]]
+TODO
 
 ## 💻 FOH Visuals
 
