@@ -5,9 +5,9 @@
 - [[Glossary|Glossary]]
 
 ## ✅ Checklists
-_Setup and teardown checklists should be available as issues each Sunday.
+_Setup and teardown checklists should be available as issues each Sunday._
 
-If you need to make changes, the checklist templates can be found in the main repository at `/checklists` and the GitHub Actions workflow (which automatically creates the issues each week) is in `/.github/workflows`._
+_If you need to make changes, the checklist templates can be found in the main repository at `/checklists` and the GitHub Actions workflow (which automatically creates the issues each week) is in `/.github/workflows`._
 
 ## 🖥️ MCR Visuals 
 _Articles that cover the MCR visuals workflow_
