@@ -8,6 +8,7 @@ In vMix:
 - The green keys are called "Preview"
 - M1 to M8 are called "Macro"
 - TAKE is called "Take"
+- FTB is called "FTB"
 - REC is called "Record"
 - STM is called "Stream"
 
