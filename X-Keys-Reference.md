@@ -21,7 +21,7 @@ In vMix:
     - `Title 3` shows the title for a special announcer (someone who is not the host but comes out to make one announcement)
     - `Title 5` shows the NDI stream in picture-in-picture.
     - `Title 6` shows the NDI lyrics
-- The "PreTitle" keys do the same thing as the "Title" keys, just on the preview instead of the output
+- The "PreTitle" keys do the same thing as the "Title" keys, but on the preview instead of the output
 - The "Macro" keys control the audio:
     - Macro 1 mutes or unmutes the audio input from the sound station
     - Macro 2 mutes or unmutes the NDI input
