@@ -7,6 +7,7 @@ In vMix:
 - The red keys are called "Input"
 - The green keys are called "Preview"
 - M1 to M8 are called "Macro"
+- TAKE is called "Take"
 - REC is called "Record"
 - STM is called "Stream"
 
