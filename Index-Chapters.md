@@ -10,7 +10,12 @@
 
 # Uncommon Indexes
 
+* If the worship is split into more than two sections, then you can index them as
+    * Worship (Song 1)
+    * Worship (Songs 2 and 3)
+    * etc.
 * Baptism
 * Child Dedication
 * Communion
 * Prayer Requests
+* Testimony (`<speaker>`)
