@@ -10,5 +10,5 @@ youtube-dl is a small command-line program to download videos from YouTube.com a
 ## Procedure
 
 1. Launch Windows Power Shell as administrator
-2. Copy the following command and paste it into the Power Shell session: `youtube-dl -f 'bestvideo[ext=mp4]+bestaudio[ext=m4a]/best[ext=mp4]/best' -o 'D:\Users\Tech\Documents\youtube-dl\%(title)s.%(ext)s' %hyperlink%`
-3. Replace "%hyperlink%" with a hyperlink which directly corresponds to a video hosted online
+2. Copy the following command and paste it into the Power Shell session: `youtube-dl -f 'bestvideo[ext=mp4]+bestaudio[ext=m4a]/best[ext=mp4]/best' -o 'D:\Users\Tech\Documents\youtube-dl\%(title)s.%(ext)s' %URL%`
+3. Replace "%URL%" with a URL which directly corresponds to a video hosted online
