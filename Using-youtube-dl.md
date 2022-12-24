@@ -16,6 +16,3 @@ See the github project page for youtube-dl to see all of the available arguments
 1. Launch Windows Power Shell as administrator
 2. Copy the following command and paste it into the Power Shell session: `youtube-dl -f 'bestvideo[ext=mp4]+bestaudio[ext=m4a]/best[ext=mp4]/best' -o 'D:\Users\Tech\Documents\youtube-dl\%(title)s.%(ext)s' %URL%`
 3. Replace "%URL%" with a URL which directly corresponds to a video hosted online
-
-## Limit output to 1080p 
-`youtube-dl -f 'bestvideo[height<=1080]+bestaudio/best[height<=1080]'-o 'D:\Users\Tech\Documents\youtube-dl\%(title)s.%(ext)s' %URL%`
