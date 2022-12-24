@@ -1,0 +1,14 @@
+# Using youtube-dl
+
+## Introduction
+This article covers how to use youtube-dl to download online videos.
+
+[[youtube-dl on chocolately|https://community.chocolatey.org/packages/youtube-dl]]
+
+youtube-dl is a small command-line program to download videos from YouTube.com and a few more sites. It is written in Python and it's not platform specific. It should work in your Unix box, in Windows or in Mac OS X. It is released to the public domain, which means you can modify it, redistribute it or use it however you like.
+
+## Procedure
+
+1. Launch Windows Power Shell as administrator
+2. Copy the following command and paste it into the Power Shell session: `youtube-dl -f 'bestvideo[ext=mp4]+bestaudio[ext=m4a]/best[ext=mp4]/best' -o 'D:\Users\Tech\Documents\youtube-dl\%(title)s.%(ext)s' %hyperlink%`
+3. Replace "%hyperlink%" with a hyperlink which directly corresponds to a video hosted online
