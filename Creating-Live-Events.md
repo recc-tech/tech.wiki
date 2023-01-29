@@ -11,7 +11,7 @@ This is the event creation page on the BoxCast platform. It will default to the 
 
 ## Create events for the Kid's Program / events primarily featuring copyrighted material
 
-1. Name the event `Kid's Connection LIVE: [date]`. When the event is created, the `[date]` will automatically be replaced by the scheduled date of the event. 
+1. Name the event `Kid's Connection LIVE: [date]`. When the event is created, the `[date]` will automatically be replaced by the scheduled date of the event (as long as the event is recurring).
 2. Ignore the Description and Preview Image elements.
 3. Set the Source to **Primary RECC Stream**. 
 4. Set the Video Resolution to **1080p**. This should match the vMix program output resolution.
