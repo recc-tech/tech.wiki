@@ -41,7 +41,7 @@ This is the event creation page on the BoxCast platform. It will default to the 
 ## Create events for the Main Program / events primarily featuring original content
 
 
-1. Name the event `Sunday Gathering LIVE: [date]` if the event is held on a Sunday morning, or `Special Event LIVE: Worship Night [date]` if the event is not held on a Sunday but primarily features original content, in this case a worship event held on a weeknight. The `[date]` will automatically be replaced by the date of the event. 
+1. Name the event `Sunday Gathering LIVE: [date]` if the event is held on a Sunday morning, or `Special Event LIVE: Worship Night [date]` if the event is not held on a Sunday but primarily features original content, in this case a worship event held on a weeknight. The `[date]` will automatically be replaced by the date of the event (as long as the event is recurring).
 
 2. Ignore the Description and Preview Image elements.
 
