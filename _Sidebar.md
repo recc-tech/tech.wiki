@@ -14,6 +14,7 @@ _Articles that cover the MCR visuals workflow_
 
 - [[X-Keys Reference|X-Keys Reference]]
 - [[Using youtube-dl|Using youtube-dl]]
+- [[Troubleshooting Camera Issues|Troubleshooting Camera Issues]]
 
 ### 🖥️ Setting Up Events
 _Procedural articles on how to configure live streaming events for delivery to endpoints_
