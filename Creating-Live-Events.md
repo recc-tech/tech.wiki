@@ -68,7 +68,7 @@ This is the event creation page on the BoxCast platform. It will default to the 
 14. Toggle **Request Automated Captioning When Recorded**. For more information, see [BoxCast's support article on the subject](https://support.boxcast.com/en/articles/4235084-automatically-caption-a-live-broadcast).
 
 > :warning: __Important!__  \
-> Do ___not___ toggle "Enable Live-Only". If enabled, BoxCast will not record the event as the broadcast progresses, and will introduce problems for rebroadcasting. For example, it will take approximately 20 minutes to upload a local recording, and as transcoding is a 1:1 process it will take at least as long as the local recording's file length for it to be ready for rebroadcast. This may result in you missing the first rebroadcast time slot. You will also be unable to take advantage of BoxCast's Vimeo integration for faster uploading to that platform. 
+> Do ___not___ toggle "Enable Live-Only". If enabled, BoxCast will not record the event as the broadcast progresses, and will introduce problems for rebroadcasting. For example, it will take approximately 20 minutes to upload a local recording, and will take just as long to transcode. This may result in you missing the first rebroadcast time slot. You will also be unable to take advantage of BoxCast's Vimeo integration for faster uploading to that platform. 
 
 15. Select **Schedule Broadcast** to create the event. Once created, you will be brought to the Broadcast Details page of the first event you created.
 
