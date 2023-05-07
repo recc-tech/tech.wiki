@@ -11,7 +11,7 @@ This article outlines the process for editing auto-generated captions.
     >
     > File Explorer tends to open the folder from the previous week by default. Make sure you select the correct file to edit.
     - _NOTE_: For some reason, the file select dialog tends to open behind the terminal
-    - _NOTE_: The script includes a step for removing captions during workship (since there are already lyrics). However, you might find it easier and quicker to open the VTT file in a text editor (like Notepad++) and remove the captions yourself. (There is no need to renumber the captions, just delete the unnecessary ones.)
+    - _NOTE_: The script includes a step for removing captions during worship (since there are already lyrics). However, you might find it easier and quicker to open the VTT file in a text editor (like Notepad++) and remove the captions yourself. (There is no need to renumber the captions, just delete the unnecessary ones.)
     - See the caption timestamps in BoxCast by pressing "Edit Captions"
 - An edited WebVTT file will be generated in the same directory as the input file. Upload it to all the required platforms
     - BoxCast:
