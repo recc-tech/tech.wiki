@@ -1,4 +1,4 @@
-# Common Indexes
+# Common markers
 
 1. Event Start _(end of the pre-stream title loop, beginning of first video)_
 3. Host Intro
@@ -8,7 +8,7 @@
 7. Worship Reprise _(or just "Reprise")_
 8. Host Goodbye
 
-# Uncommon Indexes
+# Uncommon markers
 
 * If the worship is split into more than two sections, then you can index them as
     * Worship (Song 1)
