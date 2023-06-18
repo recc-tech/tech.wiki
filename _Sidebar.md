@@ -25,7 +25,7 @@ _Procedural articles on how to configure live streaming events for delivery to e
 ### 🖥️ Checklists
 _Details for checklists_
 
-- [[Index Chapters|Index Chapters]]
+- [[Video Markers|Video Markers]]
 - [[Editing Captions|Editing Captions]]
 
 ## 🎧 MCR Sound
