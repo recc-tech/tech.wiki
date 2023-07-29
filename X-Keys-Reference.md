@@ -27,5 +27,5 @@ In vMix:
     - Macro 2 mutes or unmutes the NDI input
 - `Take` does a cut (i.e., it swaps the output and preview)
 - `FTB` fades to black
-- `REC` starts or stops the recording
-- `STM` starts or stops the broadcast
+- `Record` starts or stops the recording
+- `Stream` starts or stops the broadcast
