@@ -9,7 +9,7 @@ The visuals station receives the following inputs:
 
 The operator of the MCR video station controls which of these inputs are visible and audible at a given time. They also add overlays (e.g., lyrics, people's titles) from time to time.
 
-Each Sunday, setup and teardown checklists should be available in the [Issues tab](https://github.com/recc-tech/tech/issues). These will list all the things that need to be done before and after the gathering.
+Each Sunday, setup and teardown checklists should be available in the [Issues tab](https://github.com/recc-tech/tech/issues). These will list all the things that need to be done before and after the gathering. Furthermore, a script is available to walk you through the post-gathering tasks and automate certain steps. See the [[guide for the MCR teardown script|MCR Teardown Script]].
 
 ## Tools
 
