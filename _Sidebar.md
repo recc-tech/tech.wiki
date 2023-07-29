@@ -18,7 +18,7 @@ _If you need to make changes to the checklists, the templates can be found in th
 - [[Teardown Guide|MCR Visuals Teardown Guide]]
     - [[Video Markers|Video Markers]]
     - [[Editing Captions|Editing Captions]]
-- [[Troubleshooting Camera Issues|Troubleshooting Camera Issues]]
+- [[Troubleshooting|MCR Visuals Troubleshooting]]
 - Other articles:
     - [[Using youtube-dl|Using youtube-dl]]
 
