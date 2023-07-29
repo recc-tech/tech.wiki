@@ -1,6 +1,15 @@
 ## Responsibilities
 
-The operator of the MCR visuals station is responsible for live streaming and recording gatherings.
+The operator of the MCR visuals station is responsible for live streaming and recording gatherings, as well as rebroadcasting the gathering afterwards.
+
+The visuals station receives the following inputs:
+- Video from four cameras (three PTZ cameras that can be controlled from the MCR and one camera on a tripod)
+- Audio from the MCR sound station
+- Static images, and occasionally video and audio, from the FOH video station
+
+The operator of the MCR video station controls which of these inputs are visible and audible at a given time. They also add overlays (e.g., lyrics, people's titles) from time to time.
+
+See the [[setup guide|MCR Visuals Setup]] and [[teardown guide|MCR Visuals Teardown]] to know what to do before and after the gathering.
 
 ## Tools
 
@@ -14,4 +23,4 @@ The MCR visuals station has an X-keys controller to help with common actions in 
 
 ### NDI Controller
 
-The cameras are controlled using a BirdDog NDI controller. See the [[NDI Controller Reference|NDI Controller Reference]].
+The three PTZ cameras are controlled using a BirdDog NDI controller. See the [[NDI Controller Reference|NDI Controller Reference]].
