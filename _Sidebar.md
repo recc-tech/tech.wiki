@@ -1,7 +1,6 @@
 # 📑 Sidebar
 
 - [[Home|Home]]
-- [[Glossary|Glossary]]
 
 ## ✅ Checklists
 _Setup and teardown checklists should be available as issues each Sunday._
