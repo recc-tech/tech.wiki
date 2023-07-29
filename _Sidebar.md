@@ -13,6 +13,7 @@ _If you need to make changes to the checklists, the templates can be found in th
     - [[X-keys Reference]]
     - [[NDI Controller Reference]] (TODO)
 - Before the gathering:
+    - [[Generating Backup Slides]]
     - [[Creating Live Events|Creating Live Events]]
     - [[Creating Rebroadcasts|Creating Rebroadcasts]]
     - [[Downloading Videos With youtube-dl|Using youtube-dl]]
