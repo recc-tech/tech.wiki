@@ -31,6 +31,6 @@ TODO
 
 - [[ProPresenter Quick Start Guide]]
 
-## FOH Sound
+## 🔊 FOH Sound
 
 TODO
