@@ -14,4 +14,4 @@ The MCR visuals station has an X-keys controller to help with common actions in 
 
 ### NDI Controller
 
-The cameras are controlled using a BirdDog NDI controller.
+The cameras are controlled using a BirdDog NDI controller. See the [[NDI Controller Reference|NDI Controller Reference]].
