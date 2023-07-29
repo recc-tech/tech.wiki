@@ -15,20 +15,16 @@ _If you need to make changes to the checklists, the templates can be found in th
 - Before the gathering:
     - [[Creating Live Events|Creating Live Events]]
     - [[Creating Rebroadcasts|Creating Rebroadcasts]]
+    - [[Using youtube-dl to Download Videos|Using youtube-dl]]
 - After the gathering:
     - [[Video Markers|Video Markers]]
     - [[Editing Captions|Editing Captions]]
 - [[Troubleshooting|MCR Visuals Troubleshooting]]
-- Other articles:
-    - [[Using youtube-dl|Using youtube-dl]]
 
 ## 🎧 MCR Sound
-_Articles that cover MCR sound mixing for livestream_
 
 TODO
 
 ## 💻 FOH Visuals
-
-### ProPresenter 7
 
 - [[ProPresenter Quick Start Guide|ProPresenter Quick Start Guide]]
