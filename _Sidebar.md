@@ -17,8 +17,9 @@ _If you need to make changes to the checklists, the templates can be found in th
     - [[Creating Rebroadcasts|Creating Rebroadcasts]]
     - [[Using youtube-dl to Download Videos|Using youtube-dl]]
 - After the gathering:
-    - [[Video Markers|Video Markers]]
-    - [[Editing Captions|Editing Captions]]
+    - [[MCR Teardown Script]]
+    - [[Video Markers]]
+    - [[Editing Captions]]
 - [[Troubleshooting|MCR Visuals Troubleshooting]]
 
 ## 🎧 MCR Sound
@@ -27,7 +28,7 @@ TODO
 
 ## 💻 FOH Visuals
 
-- [[ProPresenter Quick Start Guide|ProPresenter Quick Start Guide]]
+- [[ProPresenter Quick Start Guide]]
 
 ## FOH Sound
 
