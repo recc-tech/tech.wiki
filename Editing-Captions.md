@@ -1,4 +1,10 @@
+> :warning: This article is out of date and needs to be updated or deleted. :warning:
+
+## Introduction
+
 This article outlines the process for editing auto-generated captions.
+
+## Editing Captions
 
 > :warning: Note
 >
