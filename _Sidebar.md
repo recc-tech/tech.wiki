@@ -12,10 +12,10 @@ _If you need to make changes to the checklists, the templates can be found in th
 - [[Overview|MCR Visuals Overview]]
     - [[X-Keys Reference]]
     - [[NDI Controller Reference]] (TODO)
-- [[Setup Guide|MCR Visuals Setup Guide]]
+- Before the gathering:
     - [[Creating Live Events|Creating Live Events]]
     - [[Creating Rebroadcasts|Creating Rebroadcasts]]
-- [[Teardown Guide|MCR Visuals Teardown Guide]]
+- After the gathering:
     - [[Video Markers|Video Markers]]
     - [[Editing Captions|Editing Captions]]
 - [[Troubleshooting|MCR Visuals Troubleshooting]]
