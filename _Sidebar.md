@@ -7,22 +7,16 @@ _Setup and teardown checklists should be available as issues each Sunday._
 
 _If you need to make changes to the checklists, the templates can be found in the main repository at [`/checklists/`](https://github.com/recc-tech/tech/tree/main/checklists). To add a new checklist, just add a new template and it should automatically be created as an issue on subsequent Sundays._
 
-## 🖥️ MCR Visuals 
-_Articles that cover the MCR visuals workflow_
+## 🖥️ MCR Visuals
 
-- [[X-Keys Reference|X-Keys Reference]]
+- [[Overview|MCR Visuals Overview]]
+    - [[X-Keys Reference|X-Keys Reference]]
+    - [[NDI Controller Reference|NDI Controller Reference]] (TODO)
+
 - [[Using youtube-dl|Using youtube-dl]]
 - [[Troubleshooting Camera Issues|Troubleshooting Camera Issues]]
-
-### 🖥️ Setting Up Events
-_Procedural articles on how to configure live streaming events for delivery to endpoints_
-
 - [[Creating Live Events|Creating Live Events]]
 - [[Creating Rebroadcasts|Creating Rebroadcasts]]
-
-### 🖥️ Checklists
-_Details for checklists_
-
 - [[Video Markers|Video Markers]]
 - [[Editing Captions|Editing Captions]]
 
