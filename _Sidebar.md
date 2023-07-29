@@ -10,7 +10,7 @@ _If you need to make changes to the checklists, the templates can be found in th
 ## 🖥️ MCR Visuals
 
 - [[Overview|MCR Visuals Overview]]
-    - [[X-Keys Reference]]
+    - [[X-keys Reference]]
     - [[NDI Controller Reference]] (TODO)
 - Before the gathering:
     - [[Creating Live Events|Creating Live Events]]
@@ -28,3 +28,7 @@ TODO
 ## 💻 FOH Visuals
 
 - [[ProPresenter Quick Start Guide|ProPresenter Quick Start Guide]]
+
+## FOH Sound
+
+TODO
