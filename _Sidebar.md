@@ -1,7 +1,6 @@
 # 📑 Sidebar
 
 - [[Home|Home]]
-- [[Git Overview|Git Overview]]
 - [[Glossary|Glossary]]
 
 ## ✅ Checklists
