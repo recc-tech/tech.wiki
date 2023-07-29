@@ -15,11 +15,11 @@ _If you need to make changes to the checklists, the templates can be found in th
 - Before the gathering:
     - [[Creating Live Events|Creating Live Events]]
     - [[Creating Rebroadcasts|Creating Rebroadcasts]]
-    - [[Using youtube-dl to Download Videos|Using youtube-dl]]
+    - [[Downloading Videos With youtube-dl|Using youtube-dl]]
 - After the gathering:
     - [[MCR Teardown Script]]
     - [[Video Markers]]
-    - [[Editing Captions]]
+    - [[Editing Captions]] (OUTDATED)
 - [[Troubleshooting|MCR Visuals Troubleshooting]]
 
 ## 🎧 MCR Sound
