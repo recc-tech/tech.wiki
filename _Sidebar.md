@@ -18,8 +18,8 @@ _If you need to make changes to the checklists, the templates can be found in th
     - [[Creating Rebroadcasts|Creating Rebroadcasts]]
     - [[Downloading Videos With youtube-dl|Using youtube-dl]]
 - After the gathering:
-    - [[MCR Teardown Script]]
-    - [[Video Markers]]
+    - [[Using the MCR Teardown Script|MCR Teardown Script]]
+    - [[Creating Video Markers|Video Markers]]
     - [[Editing Captions]] (OUTDATED)
 - [[Troubleshooting|MCR Visuals Troubleshooting]]
 
