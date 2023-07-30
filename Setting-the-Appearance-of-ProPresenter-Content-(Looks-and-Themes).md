@@ -50,7 +50,7 @@ To edit the theme, go to More (the ... icon next to the reflow editor) > Theme E
 
 To edit the looks, go to Screens (at the very top of the page) > Edit Looks...
 
-## Adjusting the Appearance the Slides
+## Adjusting the Appearance of the Slides
 
 If a slide doesn't look right, first check that you're using the correct look. Every look can be activated by a corresponding macro. You can also drag a macro onto a slide so that the macro is activated when you switch to that slide. *Every* slide in the presentation other than videos should have a macro to set the correct look, otherwise we risk using the wrong look after switching slides. For example, if you switch from lyrics to an announcement slide without changing looks, it leaves behind the semiopaque lower third rectangle on the NDI output.
 
