@@ -1,0 +1,5 @@
+Setup and teardown checklists should be available in the [Issues tab](https://github.com/recc-tech/tech/issues) each Sunday.
+
+If you need to make changes to the checklists, the templates can be found in the main repository at [/checklists/](https://github.com/recc-tech/tech/tree/main/checklists). To add a new checklist, just add a new template and it should automatically be created as an issue on subsequent Sundays.
+
+The checklist templates are converted to issues by a GitHub Action: [issues-for-checklists.yml](https://github.com/recc-tech/tech/blob/main/.github/workflows/issues-for-checklists.yml). The action runs automatically early every Sunday morning. It can also be triggered manually from the [Actions tab](https://github.com/recc-tech/tech/actions/workflows/issues-for-checklists.yml).
