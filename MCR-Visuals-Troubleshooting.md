@@ -35,7 +35,7 @@ Run the update troubleshooter. As of 2023-07-29 we've never had the troubleshoot
 
 </details>
 
-<details><summary>_The external output isn't showing up on the monitors_</summary>
+<details><summary><i>The external output isn't showing up on the monitors</i></summary>
 
 Try deactivating the external output in vMix and then reactivating it. If this doesn't work, try restarting vMix or the computer.
 
