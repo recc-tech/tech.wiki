@@ -34,3 +34,9 @@ First try restarting the video feed by clicking "RESTART VIDEO." If this does no
 Run the update troubleshooter. As of 2023-07-29 we've never had the troubleshooter find a reason for the error, but somehow just running the troubleshooter has always fixed the issue.
 
 </details>
+
+<details><summary>_The external output isn't showing up on the monitors_</summary>
+
+Try deactivating the external output in vMix and then reactivating it. If this doesn't work, try restarting vMix or the computer.
+
+</details>
