@@ -1,5 +1,6 @@
 ## Introduction
 
+This article is meant to structure the creation of new live events on BoxCast. If you would like to create rebroadcasts on BoxCast, see the article for [[creating rebroadcasts on BoxCast]]. If you would like to create events on Church Online Platform, see the article for [[creating events on Church Online Platform]].
 
 ## Getting to the Broadcast Creation Page
 
