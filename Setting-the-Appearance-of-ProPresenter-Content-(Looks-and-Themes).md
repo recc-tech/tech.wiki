@@ -54,7 +54,7 @@ To edit the looks, go to Screens (at the very top of the page) > Edit Looks...
 
 If a slide doesn't look right, first check that you're using the correct look. Every look can be activated by a corresponding macro. You can also drag a macro onto a slide so that the macro is activated when you switch to that slide. *Every* slide in the presentation other than videos should have a macro to set the correct look, otherwise we risk using the wrong look after switching slides. For example, if you switch from lyrics to an announcement slide without changing looks, it leaves behind the semiopaque lower third rectangle on the NDI output.
 
-If you're confident you're using the right look but still aren't satisfied with the appearance of a certain slide, check which theme slide is being used by the given look and adjust that theme slide.
+If you're confident you're using the right look but still aren't satisfied with the appearance of a certain slide, check which theme slide is being used by the current look and adjust that theme slide.
 > :warning: Warning :warning:
 >
 > Do not edit the appearance of the slides directly as this may mess up the appearance of the output for one screen or the other. For example, if you set a background on the slide itself, then the NDI output will no longer be transparent.
