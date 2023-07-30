@@ -6,7 +6,7 @@ The MCR teardown script guides you through the tasks that need to be performed a
 
 There should be a desktop shortcut called "MCR Teardown." Double-click on it to get started. The script should then ask you to enter certain pieces of information it needs: the title and series of today's message and the URL of today's event in BoxCast.
 
-Alternatively, you can start the script directly in the command line. Open a terminal, move to the directory `D:\Users\Tech\Documents\tech\scripts` using the `cd` command, and run `mcr_teardown.py`. If you run the script from the command line, you can directly provide the required information (message series and title, BoxCast event URL) as command-line arguments. This may be more reliable than entering them via the GUI. You can also pass other parameters to make the script use a text interface instead of a GUI, show the browser windows it uses when automatically working on BoxCast, etc. To see all the arguments can be provided, run `python mcr_teardown.py --help`.
+Alternatively, you can start the script directly in the command line. Open a terminal, move to the directory `D:\Users\Tech\Documents\tech\scripts` using the `cd` command, and run `mcr_teardown.py`. If you run the script from the command line, you can directly provide the required information (message series and title, BoxCast event URL) as command-line arguments. This may be more reliable than entering them via the GUI. You can also pass other parameters to make the script use a text interface instead of a GUI, show the browser windows it uses when automatically working on BoxCast, etc. To see all the command-line arguments that can be provided, run `python mcr_teardown.py --help`.
 
 ## Using the Script
 
