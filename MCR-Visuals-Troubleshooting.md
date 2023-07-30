@@ -21,6 +21,14 @@ First try restarting the video feed by clicking "RESTART VIDEO." If this does no
 
 </details>
 
+<details><summary><i>The video from the cameras is laggy</i></summary>
+
+If there is enough time before the gathering starts, consider restarting the network switch. Ask Josiah about this.
+
+If there is not enough time or the gathering is already underway, try putting some less frequently-used sources (e.g., the center camera) on low-bandwidth mode. Occasionally this reduces the lag on the other sources.
+
+</details>
+
 <details><summary><i>There's no sound coming from the sound station</i></summary>
 
 - Check that the sound station is sending sound (look at the LR level). If not, you need to fix this at the sound station: turn up the LR level, make sure LR is unmuted, unmute the DCAs, etc.
