@@ -4,7 +4,7 @@ This page lists some tools that are available for dealing with problems you may 
 
 ## Problems
 
-<details><summary>The cameras aren't working</summary>
+<details><summary><i>The cameras aren't working</i></summary>
 
 In general, you should try simply switching cameras in the NDI controller. If the controller says "NO," try running NDI Analysis. Run the command `NDIAnalysis.exe /find` to get the name for each source and then run `NDIAnalysis.exe /source:"SOURCE"` (e.g., `NDIAnalysis.exe /source:"CAM-LEFT (CAM)"`) to get diagnostic information.
 
@@ -18,5 +18,19 @@ If the video feeds are frozen or NDI Analysis encounters issues, there may be a 
 - Cam 3 (left): http://192.168.0.101
 
 First try restarting the video feed by clicking "RESTART VIDEO." If this does not work, try rebooting the entire camera by clicking "REBOOT DEVICE."
+
+</details>
+
+<details><summary><i>There's no sound coming from the sound station</i></summary>
+
+- Check that the sound station is sending sound (look at the LR level). If not, you need to fix this at the sound station: turn up the LR level, make sure LR is unmuted, unmute the DCAs, etc.
+- Reset the "Audio IN 1-2" input.
+- Unplug the sound USB cable and plug it back in.
+
+</details>
+
+<details><summary><i>Windows says there was an error while checking for updates</i></summary>
+
+Run the update troubleshooter. As of 2023-07-29 we've never had the troubleshooter find a reason for the error, but somehow just running the troubleshooter has always fixed the issue.
 
 </details>
