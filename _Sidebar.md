@@ -12,10 +12,10 @@
     - [[Generating Backup Slides]]
     - [[Creating Events on Church Online Platform]]
     - [[Creating Live Events on BoxCast]] (SCREENSHOTS OUTDATED)
-    - [[Creating Rebroadcasts on BoxCast]] (SCREENSHOTS OUTDATED)
     - [[Downloading Videos With youtube-dl|Using youtube-dl]]
 - After the gathering:
     - [[Using the MCR Teardown Script|MCR Teardown Script]]
+    - [[Creating Rebroadcasts on BoxCast]] (SCREENSHOTS OUTDATED)
     - [[Creating Video Markers|Video Markers]]
     - [[Editing Captions]] (OUTDATED)
 - [[Troubleshooting|MCR Visuals Troubleshooting]]
