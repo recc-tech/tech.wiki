@@ -6,19 +6,20 @@
 ## 🖥️ MCR Visuals
 
 - [[Overview|MCR Visuals Overview]]
-    - [[X-keys Reference]]
-    - [[NDI Controller Reference]] (TODO)
+- [[Troubleshooting|MCR Visuals Troubleshooting]]
 - Before the gathering:
     - [[Generating Backup Slides]]
     - [[Creating Events on Church Online Platform]]
     - [[Creating Live Events on BoxCast]] (SCREENSHOTS OUTDATED)
     - [[Downloading Videos With youtube-dl|Using youtube-dl]]
+- During the gathering:
+    - [[X-keys Reference]]
+    - [[NDI Controller Reference]]
 - After the gathering:
     - [[Using the MCR Teardown Script|MCR Teardown Script]]
     - [[Creating Rebroadcasts on BoxCast]] (SCREENSHOTS OUTDATED)
     - [[Creating Video Markers|Video Markers]]
     - [[Editing Captions]] (OUTDATED)
-- [[Troubleshooting|MCR Visuals Troubleshooting]]
 
 ## 🎧 MCR Sound
 
