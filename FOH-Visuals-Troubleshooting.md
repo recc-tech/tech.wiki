@@ -21,6 +21,7 @@ This article describes steps you can take to try solving issues you may encounte
 - If the power light on the projector is on:
     - Check that the audience screen is turned on in ProPresenter.
     - Unplug the projector's input cable and plug it back in.
+    - Check that the Mac's display settings are correct (duplicate instead of extend, right?).
 - If the power light on the projector is _not_ on:
     - Press the white ON/OFF button on the side of the projector.
     - Check that the black power switch on the other side of the projector is set to ON.
