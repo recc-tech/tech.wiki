@@ -4,7 +4,7 @@ This article describes steps you can take to try solving issues you may encounte
 
 ## Problems
 
-<details><summary><i>The slides don't look right (either on the projectors or on the livestream)</i></summary>
+<details><summary><h3>The slides don't look right (either on the projectors or on the livestream)</h3></summary>
 
 - If there's too much text on one slide, use the reflow editor (near the middle at the top of the page) to split it across multiple slides.
 - Check that the correct look is active:
@@ -16,7 +16,7 @@ This article describes steps you can take to try solving issues you may encounte
 
 </details>
 
-<details><summary><i>Nothing is showing up on the projectors</i></summary>
+<details><summary><h3>Nothing is showing up on the projectors</h3></summary>
 
 - If the power light on the projector is on:
     - Check that the audience screen is turned on in ProPresenter.
@@ -28,13 +28,13 @@ This article describes steps you can take to try solving issues you may encounte
 
 </details>
 
-<details><summary><i>The projectors are glitching (the slides keep flickering on and off)</i></summary>
+<details><summary><h3>The projectors are glitching (the slides keep flickering on and off)</h3></summary>
 
 - Try turning the power supply (the black box to the right of the visuals computer) off and back on.
 
 </details>
 
-<details><summary><i>The NDI output doesn't have a transparent background</i></summary>
+<details><summary><h3>The NDI output doesn't have a transparent background</h3></summary>
 
 - Check that the ProPresenter setting for sending an alpha channel is turned on (in Screens > Configure Screens?).
 - Check that the slide itself has a transparent background.
