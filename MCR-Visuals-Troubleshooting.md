@@ -6,7 +6,7 @@ This page lists some tools that are available for dealing with problems you may 
 
 <details><summary><h3>The cameras aren't working</h3></summary>
 
-In general, you should try simply switching cameras in the NDI controller. If the controller says "NO," try running NDI Analysis. Run the command `NDIAnalysis.exe /find` to get the name for each source and then run `NDIAnalysis.exe /source:"SOURCE"` (e.g., `NDIAnalysis.exe /source:"CAM-LEFT (CAM)"`) to get diagnostic information.
+In general, you should try simply switching cameras in the NDI controller. If the controller says "NO," try running NDI Analysis. In NDI Analysis, run the command `NDIAnalysis.exe /find` to get the name for each source and then run `NDIAnalysis.exe /source:"SOURCE"` (e.g., `NDIAnalysis.exe /source:"CAM-LEFT (CAM)"`) to get diagnostic information.
 
 #### If the Video is Still Working
 If the cameras are still sending video and NDI Analysis shows that packets are being sent and received successfully, the problem is most likely with the NDI controller. Try turning it off and back on.
