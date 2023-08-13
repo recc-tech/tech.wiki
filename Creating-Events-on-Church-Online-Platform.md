@@ -27,17 +27,12 @@ Unlike with BoxCast, it is not necessary to create discrete events for different
 
 ![COP Interface 4](https://user-images.githubusercontent.com/43655839/169722573-7c5ad75b-f8d5-4e32-9050-fbe466458326.jpg)
 
-Currently, the global embed code for all events received and transcoded by BoxCast is the following:
+The global embed code can be found on BoxCast:
 
-```html
-<div id="boxcast-widget-dihucxlq2coankbx2iko"></div><script type="text/javascript" charset="utf-8">(function(d, s, c, o) {var js = d.createElement(s), fjs = d.getElementsByTagName(s)[0];var h = (('https:' == document.location.protocol) ? 'https:' : 'http:');js.src = h + '//js.boxcast.com/v3.min.js';js.onload = function() { boxcast.noConflict()('#boxcast-widget-'+c).loadChannel(c, o); };js.charset = 'utf-8';fjs.parentNode.insertBefore(js, fjs);}(document, 'script', 'dihucxlq2coankbx2iko', {"showTitle":0,"showDescription":0,"showHighlights":0,"showRelated":false,"defaultVideo":"next","market":"unknown","showDocuments":false,"showIndex":false,"showDonations":false}));</script>
-``` 
-
-This global embed code can be found on the BoxCast platform:
-
-1. Go to the "Embed Media" section on BoxCast.
-2. Select "JavaScript" and "Player."
-3. Copy the embed code.
+1. Log in to BoxCast using the owner account (lorenzo@riversedge.life).
+2. Go to the "Embed" section.
+3. Select the media type "Broadcasts," the filter "All," the integration method "JavaScript," and the layout "Player."
+4. Copy the embed code.
 
 > :warning: __Important!__  \
 > Also, ensure that the video starts at least 5 minutes before the service begins. This is so that the five minute countdown is streamed to end users, and so that those who attend the online event early have something to watch. Even if no content is being actively received and transcoded by boxcast, the embed code is dynamic and will inform users that the stream has not yet started, but will momentarily. 
