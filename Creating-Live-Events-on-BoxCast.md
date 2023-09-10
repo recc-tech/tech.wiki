@@ -6,11 +6,11 @@ This article is meant to structure the creation of new live events on BoxCast. I
 
 1. Navigate to "Schedule a Broadcast." This is found in the sidebar, underneath "Broadcasts." If prompted, select "Standard Scheduling."
 
-![image](https://github.com/recc-tech/tech/assets/43655839/e4f89235-f9ef-40e4-b0fe-e0e111ff2cef)
-
 This is the event creation page on the BoxCast platform. It will default to the "Quick Entry" interface, which will be covered in this article. There is also the "Wizard" interface, and the "Bulk" interface. It is not recommended to use these other two interface options. 
 
 ## Create Events for the Kids' Program (or Other Events Primarily Featuring Copyrighted Material)
+
+![image](https://github.com/recc-tech/tech/assets/43655839/8018e927-8691-4278-8315-641b53b7b2f0)
 
 1. Select **Recurring Series**.
 2. Set the Start Date of the event. Typically, this will be a Sunday. Click on the calendar icon to open a date picker. 
@@ -22,25 +22,25 @@ This is the event creation page on the BoxCast platform. It will default to the 
 8. Set the Video Resolution to **1080p**. This should match the vMix program output resolution.
 9. Set the Frame Rate to **30fps Max**. This should match the vMix program output frame rate. 
 
-![image](https://github.com/recc-tech/tech/assets/43655839/13ebaf2c-c391-4fcc-93a8-c73cc5fc17ee)
+![image](https://github.com/recc-tech/tech/assets/43655839/650423d7-ce1f-4965-8ad9-78bb724b500d)
 
 10. Set Visibility to **Public**.
 11. Do not activate any social media integrations.
 12. Select **Recording Options**.
 13. Disable "Record Broadcast" so that a recording is not saved.
 
-![image](https://github.com/recc-tech/tech/assets/43655839/06d73e19-68cc-4071-a6f1-adff166339c9)
+![image](https://github.com/recc-tech/tech/assets/43655839/eef1ad63-2c52-43f4-9e4a-12a53281a0cf)
 
 > :warning: __Important!__  \
 > Facebook, YouTube, and any other stream destination should only be active for the event that will primarily feature original content. Do ___not___ add them for any event that primarily features copyrighted content. The copyright holders will typically only allow us to stream such content to our own website.  
 
 14. Select **Schedule Broadcast** to create the event. Once created, you will be brought to the Broadcast Details page of the first event you created.
 
-![image](https://github.com/recc-tech/tech/assets/43655839/5cfd0e10-2e0f-49e0-a10f-15f740fed6ee)
+![image](https://github.com/recc-tech/tech/assets/43655839/00746636-700b-4ca9-9a59-aba7ce5f86ea)
 
 15. Validate the event properties on the Broadcast Details page. If something is incorrect, you made a mistake and will have to delete all 10 reoccurring events from Dashboard > Upcoming Broadcasts and follow this section again to recreate the events properly. 
 
-## Creating Events for the Main Program (or Other Events Primarily Featuring Original Content)
+## Create Events for the Main Program (or Other Events Primarily Featuring Original Content)
 
 1. Name the event `Sunday Gathering LIVE: [date]` if the event is held on a Sunday morning, or `Special Event LIVE: Worship Night [date]` if the event is not held on a Sunday but primarily features original content, in this case a worship event held on a weeknight. The `[date]` will automatically be replaced by the date of the event (as long as the event is recurring).
 
