@@ -2,7 +2,7 @@
 
 This article is meant to structure the creation of new live events on BoxCast. If you would like to create rebroadcasts on BoxCast, see the article for [[creating rebroadcasts on BoxCast]]. If you would like to create events on Church Online Platform, see the article for [[creating events on Church Online Platform]].
 
-## Getting to the Broadcast Creation Page
+## Navigate to the Broadcast Creation Page
 
 1. Navigate to "Schedule a Broadcast." This is found in the sidebar, underneath "Broadcasts." If prompted, select "Standard Scheduling."
 
@@ -10,7 +10,7 @@ This article is meant to structure the creation of new live events on BoxCast. I
 
 This is the event creation page on the BoxCast platform. It will default to the "Quick Entry" interface, which will be covered in this article. There is also the "Wizard" interface, and the "Bulk" interface. It is not recommended to use these other two interface options. 
 
-## Creating Events for the Kid's Program (or Other Events Primarily Featuring Copyrighted Material)
+## Create Events for the Kids' Program (or Other Events Primarily Featuring Copyrighted Material)
 
 1. Select **Recurring Series**.
 2. Set the Start Date of the event. Typically, this will be a Sunday. Click on the calendar icon to open a date picker. 
@@ -31,12 +31,12 @@ This is the event creation page on the BoxCast platform. It will default to the 
 
 ![image](https://github.com/recc-tech/tech/assets/43655839/06d73e19-68cc-4071-a6f1-adff166339c9)
 
-
 > :warning: __Important!__  \
 > Facebook, YouTube, and any other stream destination should only be active for the event that will primarily feature original content. Do ___not___ add them for any event that primarily features copyrighted content. The copyright holders will typically only allow us to stream such content to our own website.  
 
 14. Select **Schedule Broadcast** to create the event. Once created, you will be brought to the Broadcast Details page of the first event you created.
 
+![image](https://github.com/recc-tech/tech/assets/43655839/5cfd0e10-2e0f-49e0-a10f-15f740fed6ee)
 
 15. Validate the event properties on the Broadcast Details page. If something is incorrect, you made a mistake and will have to delete all 10 reoccurring events from Dashboard > Upcoming Broadcasts and follow this section again to recreate the events properly. 
 
