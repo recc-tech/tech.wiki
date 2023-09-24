@@ -59,9 +59,9 @@ This is the event creation page on the BoxCast platform. It will default to the 
 
 ![image](https://github.com/recc-tech/tech/assets/43655839/e9b603d0-7264-4075-9e3a-84d1f305bd1c)
 
-11. Select **Facebook** and **YouTube** as Destinations. For more information about Destinations, see [BoxCast's support article on the subject](https://support.boxcast.com/en/articles/4235103-simulcast-to-facebook-youtube-twitter).
-12. Set the Facebook Live destination to **Page**. Ensure the "River's Edge Community Church" Facebook page is selected. 
-13. Set the YouTube Live destination to **Public**. Ensure the channel "MyRiversEdge" is selected. 
+12. Select **Facebook** and **YouTube** as Destinations. For more information about Destinations, see [BoxCast's support article on the subject](https://support.boxcast.com/en/articles/4235103-simulcast-to-facebook-youtube-twitter).
+13. Set the Facebook Live destination to **Page**. Ensure the "River's Edge Community Church" Facebook page is selected. 
+14. Set the YouTube Live destination to **Public**. Ensure the channel "MyRiversEdge" is selected. 
 
 > :warning: __Important!__  \
 > While the YouTube integration should have its login information cached, the Facebook integration may not, and you may need to log in with a Facebook account with sufficient permission to stream to the page. Reach out to the River's Edge Community Church Facebook page admin for more information.
