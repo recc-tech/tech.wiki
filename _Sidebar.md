@@ -10,7 +10,7 @@
 - Before the gathering:
     - [[Generating Backup Slides]]
     - [[Creating Events on Church Online Platform]]
-    - [[Creating Live Events on BoxCast]] (SCREENSHOTS OUTDATED)
+    - [[Creating Live Events on BoxCast]]
     - [[Downloading Videos With youtube-dl|Using youtube-dl]]
 - During the gathering:
     - [[X-keys Reference]]
