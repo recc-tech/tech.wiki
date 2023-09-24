@@ -19,8 +19,8 @@ This is the event creation page on the BoxCast platform. It will default to the 
 5. Select a Recurrence Pattern that is _weekly_, ending after _10_ occurrences.
 6. Name the event `Kid's Connection LIVE: [date]`. When the event is created, the `[date]` will automatically be replaced by the scheduled date of the event (_as long as the event is recurring_).
 7. Set the Source to **Primary RECC Stream**. 
-8. Set the Video Resolution to **1080p**. This should match the vMix program output resolution.
-9. Set the Frame Rate to **30fps Max**. This should match the vMix program output frame rate. 
+8. Set the Video Resolution to **1080p**. This must match the vMix program output resolution.
+9. Set the Frame Rate to **30fps Max**. This must match the vMix program output frame rate. 
 
 ![image](https://github.com/recc-tech/tech/assets/43655839/650423d7-ce1f-4965-8ad9-78bb724b500d)
 
@@ -42,29 +42,30 @@ This is the event creation page on the BoxCast platform. It will default to the 
 
 ## Create Events for the Main Program (or Other Events Primarily Featuring Original Content)
 
-1. Name the event `Sunday Gathering LIVE: [date]` if the event is held on a Sunday morning, or `Special Event LIVE: Worship Night [date]` if the event is not held on a Sunday but primarily features original content, in this case a worship event held on a weeknight. The `[date]` will automatically be replaced by the date of the event (as long as the event is recurring).
+1. Select **Recurring Series**.
+2. Set the Start Date of the event. Typically, this will be a Sunday. Click on the calendar icon to open a date picker. 
+3. Set the Start Time to **10:25 AM**.
+4. Set the End Time to **12:00 PM**.
+5. Select a Recurrence Pattern that is _weekly_, ending after _10_ occurrences.
+6. Name the event `Sunday Gathering LIVE: [date]` if the event is held on a Sunday morning, or `Special Event LIVE: Worship Night [date]` if the event is not held on a Sunday but primarily features original content, in this case a worship event held on a weeknight. The `[date]` will automatically be replaced by the date of the event (as long as the event is recurring).
+7. Ignore the Description and Preview Image elements.
 
-2. Ignore the Description and Preview Image elements.
+![image](https://github.com/recc-tech/tech/assets/43655839/ce5a4d56-a20a-4bc1-9516-78294b6aed66)
 
-3. Set the Source to **Primary RECC Stream**.
-4. Set the Video Resolution to **1080p**. This should match the vMix program output resolution.
-5. Set the Frame Rate to **30fps Max**. This should match the vMix program output frame rate. 
-6. Set the Start Date of the event. Typically, this will be a Sunday. Click on the calendar icon to open a date picker. 
-7. Set the Start Time to **10:25 AM**.
-8. Set the End Time to **12:00 PM**.
-9. Toggle the "Make This a Recurring Broadcast" button _if the event is recurring_. Once toggled, recurrence parameters will appear. Events should typically reoccur **Weekly**, ending after **10** occurrences at most. 
+8. Define the Source as **Live Broadcast**.
+9. Set the Source to **Primary RECC Stream**. 
+10. Set the Video Resolution to **1080p**. This must match the vMix program output resolution.
+11. Set the Frame Rate to **30fps Max**. This must match the vMix program output frame rate. 
 
-![BOX Interface 5](https://user-images.githubusercontent.com/43655839/181587590-a0b2ee8a-d9d2-43df-8645-81b22f8c9c91.png)
+![image](https://github.com/recc-tech/tech/assets/43655839/e9b603d0-7264-4075-9e3a-84d1f305bd1c)
 
-10. Set Broadcast Type to **Public**.
 11. Select **Facebook** and **YouTube** as Destinations. For more information about Destinations, see [BoxCast's support article on the subject](https://support.boxcast.com/en/articles/4235103-simulcast-to-facebook-youtube-twitter).
+12. Set the Facebook Live destination to **Page**. Ensure the "River's Edge Community Church" Facebook page is selected. 
+13. Set the YouTube Live destination to **Public**. Ensure the channel "MyRiversEdge" is selected. 
 
-![BOX Interface 6](https://user-images.githubusercontent.com/43655839/181589347-90bce35b-d71f-432d-816a-7bd30db201a8.png)
 
-12. Set the YouTube Live destination to **Public**. Ensure the channel "MyRiversEdge" is selected. 
-13. Set the Facebook Live destination to **Page**. Ensure the "River's Edge Community Church" Facebook page is selected.
 
-![BOX Interface 7](https://user-images.githubusercontent.com/43655839/181592100-f132e22a-9ce0-416c-b185-a2601969663c.png)
+![image](https://github.com/recc-tech/tech/assets/43655839/d3be0bdb-0845-44a3-b331-f5657ad421d0)
 
 14. Toggle **Request Automated Captioning When Recorded**. For more information, see [BoxCast's support article on the subject](https://support.boxcast.com/en/articles/4235084-automatically-caption-a-live-broadcast).
 
