@@ -63,17 +63,22 @@ This is the event creation page on the BoxCast platform. It will default to the 
 12. Set the Facebook Live destination to **Page**. Ensure the "River's Edge Community Church" Facebook page is selected. 
 13. Set the YouTube Live destination to **Public**. Ensure the channel "MyRiversEdge" is selected. 
 
-
+> :warning: __Important!__  \
+> While the YouTube integration should have its login information cached, the Facebook integration may not, and you may need to log in with a Facebook account with sufficient permission to stream to the page. Reach out to the River's Edge Community Church Facebook page admin for more information.
 
 ![image](https://github.com/recc-tech/tech/assets/43655839/d3be0bdb-0845-44a3-b331-f5657ad421d0)
 
-14. Toggle **Request Automated Captioning When Recorded**. For more information, see [BoxCast's support article on the subject](https://support.boxcast.com/en/articles/4235084-automatically-caption-a-live-broadcast).
+15. Set the event Visibility to **Public**.
+16. Ensure Record Broadcast is **enabled**.
 
-> :warning: __Important!__  \
-> Do ___not___ toggle "Enable Live-Only". If enabled, BoxCast will not record the event as the broadcast progresses, and will introduce problems for rebroadcasting. For example, it will take approximately 20 minutes to upload a local recording, and will take just as long to transcode. This may result in you missing the first rebroadcast time slot. You will also be unable to take advantage of BoxCast's Vimeo integration for faster uploading to that platform. 
+![image](https://github.com/recc-tech/tech/assets/43655839/6e7f5fdf-98b8-425d-b199-6b21bc0912f4)
 
-15. Select **Schedule Broadcast** to create the event. Once created, you will be brought to the Broadcast Details page of the first event you created.
+17. Under Advanced, enable **Request Automated Captioning When Recorded**. For more information, see [BoxCast's support article on the subject](https://support.boxcast.com/en/articles/4235084-automatically-caption-a-live-broadcast).
 
-![BOX Interface 8](https://user-images.githubusercontent.com/43655839/181593058-6b96e7a5-fbab-4aa8-9dcd-4ae765d7c102.png)
+![image](https://github.com/recc-tech/tech/assets/43655839/73fd00fc-7d0e-4418-8bcd-723f8e799d9b)
 
-16. Validate the event properties on the Broadcast Details page. If something is incorrect, you made a mistake and will have to delete all 10 reoccurring events from Dashboard > Upcoming Broadcasts and follow this section again to recreate the events properly. 
+18. Select **Schedule Broadcast** to create the event. Once created, you will be brought to the Broadcast Details page of the first event you created.
+
+19. Validate the event properties on the Broadcast Details page. If something is incorrect, you made a mistake and will have to delete all 10 reoccurring events from Dashboard > Upcoming Broadcasts and follow this section again to recreate the events properly.
+
+![image](https://github.com/recc-tech/tech/assets/43655839/1f708555-3596-4a0f-923f-dbcd89f6aa43)
