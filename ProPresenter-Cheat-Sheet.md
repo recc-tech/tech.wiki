@@ -1,0 +1,6 @@
+This page lists the steps for various common tasks in ProPresenter.
+
+| Task                                         | Keyboard Shortcut | Steps                                          |
+| -------------------------------------------- | ----------------- | ---------------------------------------------- |
+| Show/hide backgrounds for lyrics (media bin) | Ctrl+V            | Press the "Media Bin" button at the top right  |
+| Set look for multiple slides                 | -                 | Select slides, right-click, Add Action > Macro |
