@@ -27,7 +27,7 @@ Approach 1 is often easier, especially for relatively large changes (splitting t
 
 > ❕ Note ❕
 >
-> You don't need to understand the inner workings of the script for everyday use. Read what follows
+> You don't need to understand the inner workings of the script for everyday use. What follows is only documented in case something goes wrong and you need to better understand the rules for converting message notes to text for the slides, for example.
 
 The script goes through four basic steps:
 1. Find the text to be put on the slides.
