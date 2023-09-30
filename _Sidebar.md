@@ -30,6 +30,7 @@ TODO
 - [[Overview|FOH Visuals Overview]]
 - [[Troubleshooting|FOH Visuals Troubleshooting]]
 - [[ProPresenter Quick Start Guide]]
+- [[ProPresenter Cheat Sheet]]
 - [[Setting the Appearance of ProPresenter Content (Looks and Themes)]]
 
 ## 🔊 FOH Sound
