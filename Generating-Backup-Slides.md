@@ -8,8 +8,6 @@ Before launching the script, go to Planning Center Online and find the message n
 
 There should be a desktop shortcut called "Generate Slides." Double-click that to get started. The script should then open a new window showing its progress and asking that you download the message notes if you haven't already.
 
-Alternatively, you can run the script directly from the command line by moving to the `scripts/` folder using the `cd` command and then running `generate_slides.py`. Running the script through the command line allows you to specify the input files, output directory, and slide style(s) using command-line arguments, which may be more reliable than the GUI. You can also pass other parameters to make the script use a text interface instead of a GUI, show the browser windows it uses when automatically working on BoxCast, etc. To see all the command-line arguments that can be provided, run `python mcr_teardown.py --help`.
-
 ## How the Script Works
 
 The script goes through four basic steps:
