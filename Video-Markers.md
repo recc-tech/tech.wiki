@@ -3,9 +3,10 @@
 1. Event Start _(end of the pre-stream title loop, beginning of first video)_
 3. Host Intro
 4. Worship
-5. Message _(beginning of bumper video)_
-6. Worship Reprise
-7. Announcements
+5. Announcements
+6. Message _(beginning of bumper video)_
+7. Worship Reprise
+8. Host Goodbye
 
 # Uncommon Markers
 
