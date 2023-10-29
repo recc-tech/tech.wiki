@@ -3,7 +3,7 @@
 The operator of the MCR visuals station is responsible for live streaming and recording gatherings, as well as rebroadcasting the gathering afterwards.
 
 The visuals station receives the following inputs:
-- Video from four cameras (three PTZ cameras that can be controlled from the MCR and one camera on a tripod)
+- Video from five cameras (three PTZ cameras that can be controlled from the MCR, one camera on a tripod, and one small camera on the stage)
 - Audio from the MCR sound station
 - Static images, and occasionally video and audio, from the FOH video station
 
