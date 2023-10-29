@@ -1,6 +1,6 @@
 This page lists some tools that are available for dealing with problems you may encounter at the MCR visuals station.
 
-## The cameras aren't working
+## The PTZ cameras aren't working
 
 In general, you should try simply switching cameras in the NDI controller. If the controller says "NO," try running NDI Analysis. In NDI Analysis, run the command `NDIAnalysis.exe /find` to get the name for each source and then run `NDIAnalysis.exe /source:"SOURCE"` (e.g., `NDIAnalysis.exe /source:"CAM-LEFT (CAM)"`) to get diagnostic information.
 
@@ -15,11 +15,15 @@ If the video feeds are frozen or NDI Analysis encounters issues, there may be a 
 
 First try restarting the video feed by clicking "RESTART VIDEO." If this does not work, try rebooting the entire camera by clicking "REBOOT DEVICE."
 
-## The video from the cameras is laggy
+## The video from the PTZ cameras is laggy
 
 If there is enough time before the gathering starts, consider restarting the network switch. Ask Josiah about this.
 
 If there is not enough time or the gathering is already underway, try putting some less frequently-used sources (e.g., the center camera) on low-bandwidth mode. Occasionally this reduces the lag on the other sources.
+
+## There's no input from cam 4
+
+- Check the SDI cable at the back of the camera.
 
 ## There's no sound coming from the sound station
 
