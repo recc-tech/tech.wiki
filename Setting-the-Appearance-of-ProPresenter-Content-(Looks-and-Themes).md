@@ -11,7 +11,7 @@ Here are the main concepts from that tutorial:
 - _Themes._ A _theme slide_ defines the final appearance of a slide: the position of the text, the background (if any), the text colour, the font and font size, etc. A _theme_ is a collection of theme slides.
 - _Looks._ A _look_ defines, for each _screen_:
     1. what _layers_ get sent to that screen (text, background, etc.) and
-    2. the theme slide to use for that screen.
+    2. the _theme slide_ to use for that screen.
 
 ## Current Configuration
 
