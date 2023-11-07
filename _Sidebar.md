@@ -17,7 +17,7 @@
     - [[NDI Controller Reference]]
 - After the gathering:
     - [[Using the MCR Teardown Script|MCR Teardown Script]]
-    - [[Creating Rebroadcasts on BoxCast]] (SCREENSHOTS OUTDATED)
+    - [[Creating Rebroadcasts on BoxCast]]
     - [[Creating Video Markers|Video Markers]]
     - [[Editing Captions]] (OUTDATED)
 
