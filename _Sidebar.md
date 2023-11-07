@@ -21,10 +21,6 @@
     - [[Creating Video Markers|Video Markers]]
     - [[Editing Captions]] (OUTDATED)
 
-## 🎧 MCR Sound
-
-TODO
-
 ## 💻 FOH Visuals
 
 - [[Overview|FOH Visuals Overview]]
@@ -32,7 +28,3 @@ TODO
 - [[ProPresenter Quick Start Guide]]
 - [[ProPresenter Cheat Sheet]]
 - [[Setting the Appearance of ProPresenter Content (Looks and Themes)]]
-
-## 🔊 FOH Sound
-
-TODO
