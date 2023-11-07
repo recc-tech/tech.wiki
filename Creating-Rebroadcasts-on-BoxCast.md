@@ -3,26 +3,22 @@ This article is meant to structure the creation of rebroadcasts of past live eve
 
 # Create a rebroadcast from a past (live) broadcast
 
-1. Navigate to Dashboard > Past Broadcasts.
+1. Navigate to the live event to be rebroadcast. If you're not already there, you can press the `Broadcasts` button in the sidebar on the left and then select the broadcast from the list.
+2. Press the `Re-Broadcast (Simulated Live)` button.
 
-![BOX Interface 9](https://user-images.githubusercontent.com/43655839/181641845-00fc3b50-7ace-4aa3-b596-6f6c3181b0ef.png)
+!["Re-Broadcast (Simulated Live)" Button](https://github.com/recc-tech/tech/assets/77470815/60792990-44b8-43ee-8305-2b0130a0de41)
 
-2. Identify the event to be rebroadcast. This will typically be the most recent event with "LIVE" in its title. 
-3. Select the event to be rebroadcast. The event will open in the Broadcast Details page. 
-4. Select **Re-Broadcast (Simulated Live)** from the recording controls. 
+> :warning: **Note** :warning:
+>
+> If the `Re-Broadcast (Simulated Live)` button is missing, you may need to wait a few minutes for BoxCast to finish processing the recording of the event.
 
-![BOX Interface 10](https://user-images.githubusercontent.com/43655839/181643101-66a5550b-b439-4a70-8df3-144513a1a1e1.png)
+3. Set a start date. Typically, this will be the same day the live event occurred.
+4. Set a start time. The standard time slots for Sunday gatherings are 1:00 pm, 5:00 pm, and 7:00 pm.
+5. Set a broadcast name. Follow the convention "[EventName] Rebroadcast: [Date]" (e.g. `Sunday Gathering Rebroadcast: July 24, 2022`).
+6. Make sure no social media destinations (e.g., YouTube, Facebook) are selected.
+7. Make sure the event is *not* recorded. Expand the section "Recording Options" and uncheck the "Record Broadcast" option.
 
-> :warning: **Note** \
-> If the **Re-Broadcast (Simulated Live)** button is missing, this implies that the cloud recording is still processing. The button should appear shortly. 
+![Destinations and recording (annotated)](https://github.com/recc-tech/tech/assets/77470815/9e2d7f3c-4301-4f1d-bee1-051ea9246132)
 
-5. Enter a broadcast name. **Follow the convention**: "[EventName] Rebroadcast: [Date]" (e.g. `Sunday Gathering Rebroadcast: July 24, 2022`).
-6. Ignore the Description and Preview Image elements. 
-7. Set a Start Date. Typically, this will be the same day the live event occurred.
-8. Set a Start Time. Presently, our rebroadcast time slots for Sunday morning events are: `1:00 PM, 5:00 PM, 7:00 PM`. 
-
-![BOX Interface 11](https://user-images.githubusercontent.com/43655839/181644361-da099d3e-3b70-4ffb-80f5-fe4aa84cff6f.png)
-
-9. Select Schedule Broadcast to create the rebroadcast event. 
-
-10. Repeat steps 2-9 for all required rebroadcast events.
+8. Press "Schedule Broadcast.".
+9. Repeat steps 2–8 for all the required rebroadcast events.
