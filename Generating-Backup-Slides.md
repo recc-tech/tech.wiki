@@ -25,7 +25,7 @@ Approach 1 is often easier, especially for relatively large changes (splitting t
 
 ## How the Script Works
 
-> ❕ Note ❕
+> 💡 Note 💡
 >
 > You don't need to understand the inner workings of the script for everyday use. You only need to read this section if you're unable to generate good slides using the information above.
 
