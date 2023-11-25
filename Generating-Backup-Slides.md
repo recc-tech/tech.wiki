@@ -6,13 +6,13 @@ The slide generation script lets you quickly generate images to be used in case 
 
 Before launching the script, go to Planning Center Online and find the message notes in the plan (the ones that tell you which slides to make). Save them in `D:\Users\Tech\Documents\vMix Assets\By Service\YYYY-MM-DD\message-notes.txt` (where `YYYY-MM-DD` is today's date).
 
-> ❕ Note: Generating lyrics slides ❕
+> 💡 Note: Generating lyrics slides 💡
 >
 > If you want to generate slides for the lyrics as well, you can also create a file `D:\Users\Tech\Documents\vMix Assets\By Service\YYYY-MM-DD\lyrics.txt` and put the lyrics for all the songs in this one file. Use blank lines to mark the end of one slide and the beginning of the next slide. However, note that vMix is not well-suited to showing live lyrics and so it is unlikely that you will be able to show the live lyrics from the MCR.
 
 There should be a desktop shortcut called "Generate Slides." Double-click that to get started. The script should then open a new window showing its progress and asking that you download the message notes if you haven't already.
 
-If the script says it failed to start, try running it again.
+If you encounter a problem, see the [troubleshooting guide](https://github.com/recc-tech/tech/wiki/MCR-Visuals-Troubleshooting#a-custom-script-failed-to-start).
 
 ## Correcting Problems With the Slides
 
