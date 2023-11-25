@@ -6,7 +6,7 @@ The MCR teardown script guides you through the tasks that need to be performed a
 
 There should be a desktop shortcut called "MCR Teardown." Double-click on it to get started. The script should then ask you to enter certain pieces of information it needs: the title and series of today's message and the URL of today's event in BoxCast.
 
-If the script says that it failed to start, close the window and try running it again.
+If you encounter a problem, see the [troubleshooting guide](https://github.com/recc-tech/tech/wiki/MCR-Visuals-Troubleshooting#a-custom-script-failed-to-start).
 
 ## Using the Script
 
