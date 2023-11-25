@@ -37,4 +37,10 @@ Run the update troubleshooter. As of 2023-07-29 we've never had the troubleshoot
 
 ## The external output isn't showing up on the monitors
 
-Try deactivating the external output in vMix and then reactivating it. If this doesn't work, try restarting vMix or the computer.
+Try deactivating the external output in vMix and then reactivating it. If this doesn't work, try restarting vMix. If that doesn't work, try restarting the computer.
+
+## A custom script failed to start
+
+If a window appeared for the script but it says the script failed, then try closing that window and starting the script again.
+
+If nothing happened at all when you double-clicked, go to the folder with the scripts (it should be at `D:\Users\Tech\Documents\tech\scripts\`). There should be a file called `error.log` containing details about why the script failed to start.
