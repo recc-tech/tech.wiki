@@ -17,7 +17,7 @@ As of 2023-11-26:
 2. Bring the laptop *and charger* to the Annex.
 3. Set up the laptop and TV:
     1. Plug in extension cord.
-    2. Plug in the laptop.
+    2. Charge the laptop.
     3. Plug in the speakers and connect them to the laptop's sound output port.
     4. Connect the laptop to the TV using the VGA cable.
     2. Turn on the TV, lower the speakers, and test the video.
