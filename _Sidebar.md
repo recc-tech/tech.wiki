@@ -11,6 +11,7 @@
     - [[Generating Backup Slides]]
     - [[Creating Events on Church Online Platform]]
     - [[Creating Live Events on BoxCast]]
+    - [[Setting up in the Annex]]
     - [[Downloading Videos With youtube-dl|Using youtube-dl]]
 - During the gathering:
     - [[X-keys Reference]]
