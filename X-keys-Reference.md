@@ -13,7 +13,6 @@ In vMix:
 - STM is called `Stream`
 
 # Functionality
-- `Input n` sets input number `n` as the output
 - `Preview n` sets input number `n` as the preview
 - The `Title` keys set an overlay on the output:
     - `Title 1` shows the speaker title
