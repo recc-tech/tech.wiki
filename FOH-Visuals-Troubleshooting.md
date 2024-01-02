@@ -4,7 +4,7 @@ This article describes steps you can take to try solving issues you may encounte
 
 This may be an issue with the theme applied to the image. To confirm, try changing it to a blank theme slide (e.g., "RECC Blank" in the "RECC Message" theme). Right-click on the image and then click "Themes." If the unwanted shapes disappear, then the problem is due to a theme. In this case, one workaround to this issue is as follows.
 1. Locate the theme slide being applied. This can be done by trial and error by going through the themes slides that contain similar shapes to the ones on the newly-imported image, changing the colour of a shape, and checking that newly-imported images now have the updated colour. The previously-imported image may not immediately reflect the change, so re-import the image to be sure.
-2. Once you located the theme slide being applied, delete all the unwanted shapes from it. See the article on [[looks and themes|https://github.com/recc-tech/tech/wiki/Setting-the-Appearance-of-ProPresenter-Content-%28Looks-and-Themes%29#theme]]
+2. Once you located the theme slide being applied, delete all the unwanted shapes from it. See the article on [[looks and themes|Setting the Appearance of ProPresenter Content (Looks and Themes)#theme]].
     > ⚠️ IMPORTANT ⚠️
     >
     > The "RECC Message" theme is being actively used, so DO NOT clear those theme slides. Other theme slides can be safely cleared because we do not use them.
