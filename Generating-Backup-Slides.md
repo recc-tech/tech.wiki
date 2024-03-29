@@ -54,12 +54,11 @@ The script will save the content of each slide in a file called `slides.json` in
 
 ### Step 3 - Generate Images
 
-The script supports three styles of slides:
+The script supports two styles of slides:
 1. Fullscreen slides, as would be used on the projectors.
-2. Lower third slides, as would be used on the live stream, with a dark background.
-3. Lower third slides with no background.
+2. Lower third slides, as would be used on the live stream.
 
-By default, only lower third slides with a dark background are generated. To choose a different style, run the script from the command line and provide the appropriate command-line argument.
+By default, only lower third slides are generated. To choose a different style, run the script from the command line and provide the appropriate command-line argument.
 
 ### Step 4 - Save Images
 
