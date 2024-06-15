@@ -7,13 +7,13 @@ This page explains the process for setting up the tech for Sunday school in the 
 
 ## Locations
 
-As of 2023-11-26:
+As of 2024-06-09:
 - Sunday school takes place in the first room on the right on the second floor of the Annex.
-- The monitor is stored in the second room on the right on the second floor of the Annex.
+- The monitor is stored in the hallway on the second floor of the Annex, just outside the first room on the right.
 
 ## Steps
 
-1. Copy the Kids Connection video to the laptop.
+1. Copy the Kids Connection video to the laptop. You can do this by first copying it onto the sound station USB and then copying it from the USB onto the laptop. Don't forget to put the USB back at the sound station when you're done.
 2. Bring the laptop *and charger* to the Annex.
 3. Set up the laptop and TV:
     1. Plug in extension cord.
