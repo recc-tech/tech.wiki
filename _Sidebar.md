@@ -7,6 +7,7 @@
 
 - [[Overview|MCR Visuals Overview]]
 - [[Troubleshooting|MCR Visuals Troubleshooting]]
+- [[vMix Cheat Sheet]]
 - Before the gathering:
     - [[Generating Backup Slides]]
     - [[Creating Events on Church Online Platform]]
