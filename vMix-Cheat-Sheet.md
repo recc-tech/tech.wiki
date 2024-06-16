@@ -20,3 +20,6 @@
 5. Left-click the previous week's video and click "Remove".
 6. Click "Add" and select this week's video.
 ![vMix Videos](https://github.com/recc-tech/tech/assets/104727978/55076d92-6480-4eb0-bc9e-944edaed7599)
+
+## Restarting a Video
+![vMix Restart](https://github.com/recc-tech/tech/assets/104727978/2e757612-5700-447d-99ac-a1fdabba4dbe)
