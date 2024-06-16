@@ -1,3 +1,10 @@
+## Table of Contents
+
+- [Opening Last Week's Preset](#opening-last-weeks-preset)
+- [Updating the Kids Video of Announcements Video](#updating-the-kids-video-or-announcements-video)
+- [Restarting a Video](#restarting-a-video)
+- [Editing Titles](#editing-titles)
+
 ## Opening Last Week's Preset
 
 1. Start the vMix app.
@@ -24,8 +31,10 @@
 ## Restarting a Video
 ![vMix Restart](https://github.com/recc-tech/tech/assets/104727978/2e757612-5700-447d-99ac-a1fdabba4dbe)
 
-## Editing a Title
+## Editing Titles
 
 1. Go to the "Titles" tab in vMix.
 2. Right-click the title and click "Title Editor".
 ![vMix Title Editor](https://github.com/recc-tech/tech/assets/104727978/66c9ab25-c9b0-4a2e-a6e3-73ed5adf7d24)
+
+3. Repeat step 2 for every title, including the pre-stream title, the speaker title, and both hosts' titles.
