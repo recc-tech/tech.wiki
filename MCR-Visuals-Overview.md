@@ -15,7 +15,9 @@ Each Sunday, setup and teardown checklists should be available in the [Issues ta
 
 ### vMix
 
-vMix is the software used to control what viewers see and hear. vMix has a good [interface tutorial](https://youtu.be/d0LWxiTfkY8) if it's your first time using the software.
+vMix is the software used to control what viewers see and hear.
+vMix has a good [interface tutorial](https://youtu.be/d0LWxiTfkY8) if it's your first time using the software.
+Also see the [[vMix Reference]] page for instructions for common tasks in vMix.
 
 ### X-keys Controller
 
