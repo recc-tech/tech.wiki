@@ -42,7 +42,8 @@ This article is meant to structure the creation of new events on Church Online P
 
 ![COP Interface 4](https://user-images.githubusercontent.com/43655839/169722573-7c5ad75b-f8d5-4e32-9050-fbe466458326.jpg)
 
-The global embed code can be found on BoxCast:
+The easiest way to find the embed code is to look at a previous service on Church Online Platform.
+Alternatively, the code can be found on BoxCast:
 
 1. Log in to BoxCast using the owner account (lorenzo@riversedge.life).
 2. Go to the "Embed" section.
