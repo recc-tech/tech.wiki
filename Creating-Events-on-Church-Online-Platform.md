@@ -2,7 +2,7 @@
 
 This article is meant to structure the creation of new events on Church Online Platform. If you would like to create events on BoxCast, see the articles for [[creating live events on BoxCast|Creating Live Events on BoxCast]] or [[creating rebroadcasts on BoxCast|Creating Rebroadcasts on BoxCast]].
 
-## Checking if Existing Events are Set up Properly
+## Checking an Existing Event
 
 1. Navigate to the "Services" page on Church Online Platform (https://riversedgemtl.online.church/admin/services).
 ![COP Services](https://github.com/recc-tech/tech/assets/104727978/713b9749-79fd-4e50-9f65-f264bb514623)
@@ -15,9 +15,11 @@ This article is meant to structure the creation of new events on Church Online P
 4. The rebroadcasts should be set up as follows.
 ![COP Rebroadcast Service](https://github.com/recc-tech/tech/assets/104727978/ae172a90-8ce1-44b0-903f-e871b2228134)
 
-## Create Events for all Types
+## Creating an Event
 
-Unlike with BoxCast, it is not necessary to create discrete events for different kinds of content. 
+> :bulb: Note :bulb:
+>
+> Unlike with BoxCast, it is not necessary to create discrete events for different kinds of content. 
 
 1. Go to the "Services" tab in admin mode. 
 
