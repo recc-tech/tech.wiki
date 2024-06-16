@@ -21,4 +21,5 @@ Each week, we need to update that link to point to the latest recording on Vimeo
 
 1. In admin mode, go to the "Offline" tab in the "Setup" page (https://riversedgemtl.online.church/admin/setup/offline).
 2. Paste the URL into the "Offline Content" section.
+3. Save the changes.
 ![COP Paste Vimeo Link](https://github.com/recc-tech/tech/assets/77470815/f1288c79-ebc1-442a-be7e-2880fd17b166)
