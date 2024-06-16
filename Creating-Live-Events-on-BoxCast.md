@@ -17,9 +17,7 @@ This article is meant to structure the creation of new live events on BoxCast. I
 
 ## Scheduling New Events
 
-1. Navigate to "Schedule a Broadcast." This is found in the sidebar, underneath "Broadcasts." If prompted, select "Standard Scheduling."
-
-This is the event creation page on the BoxCast platform. It will default to the "Quick Entry" interface, which will be covered in this article. There is also the "Wizard" interface, and the "Bulk" interface. It is not recommended to use these other two interface options. 
+1. Navigate to BoxCast's scheduling page (https://dashboard.boxcast.com/schedule/broadcast). This is found in the sidebar, underneath "Broadcasts." If prompted, select "Standard Scheduling."
 
 ### Creating Events for the Kids' Program (or Other Events Primarily Featuring Copyrighted Material)
 
