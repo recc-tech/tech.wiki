@@ -11,7 +11,7 @@ Each week, we need to update that link to point to the latest recording on Vimeo
 > :warning: Warning :warning:
 >
 > Check that the video has the correct date.
-> Today's video may not have been uploaded yet, so the latest video may be from last week.
+> Today's video may not have been uploaded yet, so the latest video on Vimeo may actually be from last week.
 
 3. Click the three dots in the lower right-hand corner.
 4. Click "Copy link".
