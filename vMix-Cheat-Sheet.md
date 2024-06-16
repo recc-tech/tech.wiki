@@ -10,3 +10,13 @@
 
 4. Choose the "Open" option.
 ![vMix Open (2)](https://github.com/recc-tech/tech/assets/104727978/6333861e-2d08-4d46-adb7-e7b530e388af)
+
+## Updating the Kids Video or Announcement Video
+
+1. Go to the "Videos" tab in vMix.
+2. Right-click the input to update.
+3. Select "Edit Items".
+4. At the bottom right-hand corner of the screen, the List menu should appear.
+5. Left-click the previous week's video and click "Remove".
+6. Click "Add" and select this week's video.
+![vMix Videos](https://github.com/recc-tech/tech/assets/104727978/55076d92-6480-4eb0-bc9e-944edaed7599)
