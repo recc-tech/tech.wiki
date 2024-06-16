@@ -25,7 +25,7 @@
 3. Select "Edit Items".
 4. At the bottom right-hand corner of the screen, the List menu should appear.
 5. Left-click the previous week's video and click "Remove".
-6. Click "Add" and select this week's video.
+6. Click "Add" and select this week's video. Usually the video will be in `D:\Users\Tech\Documents\vMix Assets\By Service\YYYY-MM-DD`, where `YYYY-MM-DD` is today's date.
 ![vMix Videos](https://github.com/recc-tech/tech/assets/104727978/55076d92-6480-4eb0-bc9e-944edaed7599)
 
 ## Restarting a Video
