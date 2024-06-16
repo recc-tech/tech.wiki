@@ -22,7 +22,7 @@
 - After the gathering:
     - [[Using the MCR Teardown Script|MCR Teardown Script]]
     - [[Creating Rebroadcasts on BoxCast]]
-    - [[Uploading the Vimeo Link to Church Online Platform]]
+    - [[Copying the Vimeo Link to Church Online Platform]]
     - [[Editing Captions]] (OUTDATED)
 
 ## 💻 FOH Visuals
