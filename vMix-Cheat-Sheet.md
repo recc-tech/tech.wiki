@@ -20,7 +20,7 @@
 
 ## Updating the Kids Video or Announcements Video
 
-1. Go to the "Videos" tab in vMix.
+1. Go to the "Videos" category in vMix.
 2. Right-click the input to update.
 3. Select "Edit Items".
 4. At the bottom right-hand corner of the screen, the List menu should appear.
@@ -29,12 +29,15 @@
 ![vMix Videos](https://github.com/recc-tech/tech/assets/104727978/55076d92-6480-4eb0-bc9e-944edaed7599)
 
 ## Restarting a Video
+
+1. Left-click the input you want to restart.
+2. Click the "Restart" button below the preview.
+3. Before the gathering, you should do this for all inputs in the "Loops" and "Videos" categories.
 ![vMix Restart](https://github.com/recc-tech/tech/assets/104727978/2e757612-5700-447d-99ac-a1fdabba4dbe)
 
 ## Editing Titles
 
-1. Go to the "Titles" tab in vMix.
+1. Go to the "Titles" category in vMix.
 2. Right-click the title and click "Title Editor".
-![vMix Title Editor](https://github.com/recc-tech/tech/assets/104727978/66c9ab25-c9b0-4a2e-a6e3-73ed5adf7d24)
-
 3. Repeat step 2 for every title, including the pre-stream title, the speaker title, and both hosts' titles.
+![vMix Title Editor](https://github.com/recc-tech/tech/assets/104727978/66c9ab25-c9b0-4a2e-a6e3-73ed5adf7d24)
