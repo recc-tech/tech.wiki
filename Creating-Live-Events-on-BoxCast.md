@@ -15,13 +15,13 @@ This article is meant to structure the creation of new live events on BoxCast. I
 4. The main broadcast should be streamed to Facebook Live and YouTube Live.
 ![BoxCast Main Broadcast](https://github.com/recc-tech/tech/assets/104727978/b5985f62-e2a1-437f-82c6-e32f1a354109)
 
-## Navigate to the Broadcast Creation Page
+## Scheduling New Events
 
 1. Navigate to "Schedule a Broadcast." This is found in the sidebar, underneath "Broadcasts." If prompted, select "Standard Scheduling."
 
 This is the event creation page on the BoxCast platform. It will default to the "Quick Entry" interface, which will be covered in this article. There is also the "Wizard" interface, and the "Bulk" interface. It is not recommended to use these other two interface options. 
 
-## Create Events for the Kids' Program (or Other Events Primarily Featuring Copyrighted Material)
+### Creating Events for the Kids' Program (or Other Events Primarily Featuring Copyrighted Material)
 
 ![image](https://github.com/recc-tech/tech/assets/43655839/8018e927-8691-4278-8315-641b53b7b2f0)
 
@@ -53,7 +53,7 @@ This is the event creation page on the BoxCast platform. It will default to the 
 
 15. Validate the event properties on the Broadcast Details page. If something is incorrect, you made a mistake and will have to delete all 10 reoccurring events from Dashboard > Upcoming Broadcasts and follow this section again to recreate the events properly. 
 
-## Create Events for the Main Program (or Other Events Primarily Featuring Original Content)
+### Creating Events for the Main Program (or Other Events Primarily Featuring Original Content)
 
 1. Select **Recurring Series**.
 2. Set the Start Date of the event. Typically, this will be a Sunday. Click on the calendar icon to open a date picker. 
