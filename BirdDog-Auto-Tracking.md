@@ -1,0 +1,1 @@
+![Birddog Camera Auto Track Parameters](https://github.com/recc-tech/tech/assets/77470815/3d427ad1-63fe-40ac-99e5-a21e34539c3e)
