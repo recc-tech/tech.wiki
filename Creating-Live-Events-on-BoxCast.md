@@ -2,6 +2,19 @@
 
 This article is meant to structure the creation of new live events on BoxCast. If you would like to create rebroadcasts on BoxCast, see the article for [[creating rebroadcasts on BoxCast]]. If you would like to create events on Church Online Platform, see the article for [[creating events on Church Online Platform]].
 
+## Checking if Existing Events are Set up Properly
+
+1. Navigate to the Broadcasts page on BoxCast (https://dashboard.boxcast.com/broadcasts).
+![BoxCast Broadcasts](https://github.com/recc-tech/tech/assets/104727978/c53efb9b-c2cf-487c-84f9-327002568866)
+
+2. Click the title of the event you want to check.
+
+3. For the kids broadcast, there should be no destinations.
+![BoxCast Kids Broadcast](https://github.com/recc-tech/tech/assets/104727978/4e9e4277-a157-41cc-925f-d203ab8c68a9)
+
+4. The main broadcast should also be streamed to Facebook and YouTube.
+![BoxCast Main Broadcast](https://github.com/recc-tech/tech/assets/104727978/b5985f62-e2a1-437f-82c6-e32f1a354109)
+
 ## Navigate to the Broadcast Creation Page
 
 1. Navigate to "Schedule a Broadcast." This is found in the sidebar, underneath "Broadcasts." If prompted, select "Standard Scheduling."
