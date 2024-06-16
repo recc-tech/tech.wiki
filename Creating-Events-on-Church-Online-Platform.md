@@ -21,7 +21,7 @@ This article is meant to structure the creation of new events on Church Online P
 >
 > Unlike with BoxCast, it is not necessary to create discrete events for different kinds of content. 
 
-1. Go to the "Services" tab in admin mode. 
+1. Go to the "Services" tab in admin mode (https://riversedgemtl.online.church/admin/services).
 
 ![COP Interface 1](https://user-images.githubusercontent.com/43655839/169702280-85f3473f-221a-4934-8009-336523a97dd1.png)
 
