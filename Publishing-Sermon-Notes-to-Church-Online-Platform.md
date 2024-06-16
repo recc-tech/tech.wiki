@@ -9,11 +9,17 @@
 ![COP Sermon Notes](https://github.com/recc-tech/tech/assets/104727978/7720706d-74cb-4b84-b776-40efba6924cc)
 
 6. Save the changes.
+
 > ⚠️ IMPORTANT ⚠️
 >
-> Make sure you only have today's services selected when saving.
-> For the main service, only select the main service.
-> For the rebroadcasts, select all of today's rebroadcasts.
+> Make sure you only select today's main service when saving.
 
 ![COP Save Main Service](https://github.com/recc-tech/tech/assets/104727978/2f9a5bf9-06bd-4fb1-9d8b-3e2a21e78108)
+
+7. Repeat steps 4, 5, and 6 for the rebroadcast.
+
+> ⚠️ IMPORTANT ⚠️
+>
+> Make sure you only select today's rebroadcasts when saving.
+
 ![COP Save Rebroadcast Service](https://github.com/recc-tech/tech/assets/104727978/4528f5be-1271-4eae-b991-fd2eeaf6d1a8)
