@@ -7,6 +7,12 @@ Each week, we need to update that link to point to the latest recording on Vimeo
 
 1. Go to the Vimeo library (https://vimeo.com/manage/videos).
 2. Locate today's video.
+
+> :warning: Warning :warning:
+>
+> Check that the video has the correct date.
+> Today's video may not have been uploaded yet, so the latest video may be from last week.
+
 3. Click the three dots in the lower right-hand corner.
 4. Click "Copy link".
 ![Vimeo Copy Link](https://github.com/recc-tech/tech/assets/77470815/87b20af6-f27b-4234-8121-0c4281624827)
