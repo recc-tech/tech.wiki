@@ -11,6 +11,7 @@
     - [[vMix Reference]]
     - [[X-keys Reference]]
     - [[NDI Controller Reference]]
+    - [[BirdDog Web Controller]]
     - [[BirdDog Auto Tracking]]
 - Before the gathering:
     - [[Generating Backup Slides]]
