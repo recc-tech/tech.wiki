@@ -1,5 +1,15 @@
 This page lists some tools that are available for dealing with problems you may encounter at the MCR visuals station.
 
+## Table of Contents
+
+- [The PTZ cameras aren't working](#the-ptz-cameras-arent-working)
+- [The video from the PTZ cameras is laggy](#the-video-from-the-ptz-cameras-is-laggy)
+- [There's no sound coming from the sound station](#theres-no-sound-coming-from-the-sound-station)
+- [A Windows update failed](#a-windows-update-failed)
+- [The external output isn't showing up on the monitors](#the-external-output-isnt-showing-up-on-the-monitors)
+- [A custom script failed to start](#a-custom-script-failed-to-start)
+- [The Vimeo video is stuck on "Upload pending"](#the-vimeo-video-is-stuck-on-upload-pending)
+
 ## The PTZ cameras aren't working
 
 If the cameras are still sending video, the problem may be with the NDI controller. Try turning it off and back on.
@@ -21,19 +31,18 @@ If there is enough time before the gathering starts, consider restarting the net
 
 If there is not enough time or the gathering is already underway, try putting some less frequently-used sources (e.g., the center camera) on low-bandwidth mode. Occasionally this reduces the lag on the other sources.
 
-## There's no input from cam 4
-
-- Check the SDI cable at the back of the camera.
-
 ## There's no sound coming from the sound station
 
 - Check that the sound station is sending sound (look at the LR level). If not, you need to fix this at the sound station: turn up the LR level, make sure LR is unmuted, unmute the DCAs, etc.
 - Reset the "Audio IN 1-2" input.
 - Unplug the sound USB cable and plug it back in.
 
-## Windows says there was an error while checking for updates
+## A Windows update failed
 
 Run the update troubleshooter. As of 2023-07-29 we've never had the troubleshooter find a reason for the error, but somehow just running the troubleshooter has always fixed the issue.
+
+Note that there's an update from January 2024 which is still failing (KB5034441).
+Don't worry about that one - it happens every week.
 
 ## The external output isn't showing up on the monitors
 
@@ -44,3 +53,13 @@ Try deactivating the external output in vMix and then reactivating it. If this d
 If a window appeared for the script but it says the script failed, then try closing that window and starting the script again.
 
 If nothing happened at all when you double-clicked, go to the folder with the scripts (it should be at `D:\Users\Tech\Documents\tech\scripts\`). There should be a file called `error.log` containing details about why the script failed to start.
+
+## The Vimeo video is stuck on "Upload pending"
+
+The BoxCast recording might have been corrupted.
+
+Check that our local recording can be played in VLC Media Player.
+If so, try uploading that video to Vimeo instead.
+
+On 2024-06-16, this issue occurred.
+That time, it was resolved by cutting out the first few minutes of the recording, up to the end of the intro video.
