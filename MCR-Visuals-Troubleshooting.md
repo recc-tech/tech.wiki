@@ -63,3 +63,4 @@ If so, try uploading that video to Vimeo instead.
 
 This issue occurred on 2024-06-16.
 That time, it was resolved by cutting out the first few minutes of the recording on BoxCast, up to the end of the intro video.
+According to BoxCast support, the issue may have been due to the intro video having a different aspect ratio than the rest of the stream.
