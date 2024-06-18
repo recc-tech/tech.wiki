@@ -1,5 +1,13 @@
 This article describes steps you can take to try solving issues you may encounter at the FOH visuals station.
 
+## Table of Contents
+
+- [Newly-imported images are covered by text boxes, shapes, etc.](#newly-imported-images-are-covered-by-text-boxes-shapes-etc)
+- [The slides don't look right (either on the projectors or on the livestream)](#the-slides-dont-look-right-either-on-the-projectors-or-on-the-livestream)
+- [Nothing is showing up on the projectors](#nothing-is-showing-up-on-the-projectors)
+- [The projectors are flickering](#the-projectors-are-flickering)
+- [The NDI output doesn't have a transparent background](#the-ndi-output-doesnt-have-a-transparent-background)
+
 ## Newly-imported images are covered by text boxes, shapes, etc.
 
 This may be an issue with the theme applied to the image. To confirm, try changing it to a blank theme slide (e.g., "RECC Blank" in the "RECC Message" theme). Right-click on the image and then click "Themes." If the unwanted shapes disappear, then the problem is due to a theme. In this case, one workaround to this issue is as follows.
@@ -30,7 +38,7 @@ This may be an issue with the theme applied to the image. To confirm, try changi
     - Check that the black power switch on the other side of the projector is set to ON.
     - Unplug the projector's power cable and plug it back in.
 
-## The projectors are glitching (the slides keep flickering on and off)
+## The projectors are flickering
 
 - Try turning the power supply (the black box to the right of the visuals computer) off and back on.
 
