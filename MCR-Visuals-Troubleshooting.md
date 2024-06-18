@@ -1,4 +1,4 @@
-This page lists some tools that are available for dealing with problems you may encounter at the MCR visuals station.
+This page lists some problems that have been encountered at the MCR visuals station along with possible solutions.
 
 ## Table of Contents
 
