@@ -61,5 +61,5 @@ The BoxCast recording might have been corrupted.
 Check that our local recording can be played in VLC Media Player.
 If so, try uploading that video to Vimeo instead.
 
-On 2024-06-16, this issue occurred.
+This issue occurred on 2024-06-16.
 That time, it was resolved by cutting out the first few minutes of the recording, up to the end of the intro video.
