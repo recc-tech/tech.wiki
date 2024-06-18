@@ -3,7 +3,7 @@
 The operator of the FOH visuals station is responsible for all the visuals in the sanctuary. This includes:
 - Showing videos, song lyrics, announcements, Bible verses, and more on the projectors.
 - Sending text and images to the MCR so that they can be shown on the livestream.
-- Turning the lights up and down.
+- Turning the stage lights up and down.
 
 ## Tools
 
