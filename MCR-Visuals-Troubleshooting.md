@@ -9,6 +9,7 @@ This page lists some problems that have been encountered at the MCR visuals stat
 - [The external output isn't showing up on the monitors](#the-external-output-isnt-showing-up-on-the-monitors)
 - [A custom script failed to start](#a-custom-script-failed-to-start)
 - [The Vimeo video is stuck on "Upload pending"](#the-vimeo-video-is-stuck-on-upload-pending)
+- [Failed to connect to vMix](#failed-to-connect-to-vmix)
 
 ## The PTZ cameras aren't working
 
@@ -64,3 +65,15 @@ If so, try uploading that video to Vimeo instead.
 This issue occurred on 2024-06-16.
 That time, it was resolved by cutting out the first few minutes of the recording on BoxCast, up to the end of the intro video.
 According to BoxCast support, the issue may have been due to the intro video having a different aspect ratio than the rest of the stream.
+
+## Failed to Connect to vMix
+
+If the script says "Failed to connect to vMix", it may be because the URL of vMix's web controller changed.
+To find the latest URL:
+1. Go to the "Web Controller" section in vMix's settings.
+2. There should be a "Web Site Address" and it should look something like `http://192.168.0.107:8088`, possibly with a few numbers changed.
+3. Add `/api` to the end of the URL (e.g., `http://192.168.0.107:8088/api`).
+4. Open `D:\Users\Tech\Documents\tech\scripts\config\config.toml`.
+5. Locate the `base_url` key inside the `[vmix]` section of the file.
+6. Replace the value of `base_url` with the new URL.
+7. Restart the script so that the new configuration can be loaded.
