@@ -77,4 +77,4 @@ To find the latest URL:
 5. Locate the `base_url` key inside the `[vmix]` section of the file.
 6. Replace the value of `base_url` with the new URL (e.g., `base_url = "http://192.168.0.107:8088/api"`).
 7. Restart the script so that the new configuration can be loaded.
-8. Ask Louis or Josiah to make the change permanent.
+8. Ask Louis or Josiah to commit the change and push it to GitHub so that it will still apply in future weeks.
