@@ -75,5 +75,5 @@ To find the latest URL:
 3. Add `/api` to the end of the URL (e.g., `http://192.168.0.107:8088/api`).
 4. Open `D:\Users\Tech\Documents\tech\scripts\config\config.toml`.
 5. Locate the `base_url` key inside the `[vmix]` section of the file.
-6. Replace the value of `base_url` with the new URL.
+6. Replace the value of `base_url` with the new URL (e.g., `base_url = "http://192.168.0.107:8088/api"`).
 7. Restart the script so that the new configuration can be loaded.
