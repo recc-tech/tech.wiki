@@ -24,6 +24,7 @@
     - [[Using the MCR Teardown Script|MCR Teardown Script]]
     - [[Creating Rebroadcasts on BoxCast]]
     - [[Copying the Vimeo Link to Church Online Platform]]
+    - [[Deleting Outdated Assets on Planning Center Online]]
     - [[Editing Captions]] (OUTDATED)
 
 ## 💻 FOH Visuals
