@@ -8,7 +8,7 @@ Therefore, we must regularly delete assets that are no longer needed.
 
 1. Go to the file management page in the "Media" section of Planning Center Services (https://services.planningcenteronline.com/files).
 2. Sort the files in decreasing order of size by clicking the "Size" column header.
-3. Look for files that are no longer needed (e.g., kids videos from previous weeks, bumper videos from a past series).
+3. Look for files that are no longer needed (e.g., kids videos from previous weeks, bumper videos from a past series). You can preview the file by left-clicking its file name or check which plan it is attached to by clicking on the "Plan" in the leftmost column.
 
 ## Deleting a File
 
