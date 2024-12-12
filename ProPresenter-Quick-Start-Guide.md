@@ -17,7 +17,7 @@ A video introduction to ProPresenter is also available at https://www.youtube.co
 
 ## Announcement Slides
 
-We need to add slides for the announcements.
+Let's start by adding slides for the announcements.
 This includes the announcement slides for the MC hosts as well as the rotating announcements shown at the beginning and end of the service.
 
 1. Download the announcement slides from Planning Center Online. The list of all files for today's service can be found by going to today's plan in Planning Center Online (https://services.planningcenteronline.com/dashboard/882849) and scrolling down to the "Plan Files" list at the bottom left. Please put them all in the `ProPresenter Assets` directory.
