@@ -150,6 +150,22 @@ Finally, let's import the sermon notes.
         <details><summary>:camera: $${\color{SpringGreen} \textnormal{Show Images}}$$</summary>
             <img src="https://github.com/user-attachments/assets/9f611e44-ad71-456b-9cf4-ab6cd3ca6b80" />
         </details>
+    5. Paste the slides you copied onto the verse number.
+        <details><summary>:camera: $${\color{SpringGreen} \textnormal{Show Images}}$$</summary>
+            <img src="https://github.com/user-attachments/assets/e0cc18a9-9b21-4eeb-9915-56e888a67491" />
+        </details>
+    6. Delete the slide with the verse number.
+        <details><summary>:camera: $${\color{SpringGreen} \textnormal{Show Images}}$$</summary>
+            <img src="https://github.com/user-attachments/assets/e4596c1f-4be6-45c1-9446-69c95021cc60" />
+        </details>
+    7. Add the "Scripture" look to the verse slides. Select the slides, right-click, and click Add Action > Macro > Scripture Look.
+        <details><summary>:camera: $${\color{SpringGreen} \textnormal{Show Images}}$$</summary>
+            <img src="https://github.com/user-attachments/assets/3b2f176d-1408-494a-81af-279fafd32298" />
+        </details>
+    8. In some cases, verses take multiple lines (especially psalms!). If this is the case, remove the line breaks so that the verse stays on one line. The easiest way to do this is via the "Reflow" tab.
+        <details><summary>:camera: $${\color{SpringGreen} \textnormal{Show Images}}$$</summary>
+            <img src="https://github.com/user-attachments/assets/786dfd7b-127d-4398-8951-7d48cffe6959" />
+        </details>
 
 ## Extras
 
