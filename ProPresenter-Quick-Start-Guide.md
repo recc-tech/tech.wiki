@@ -1,13 +1,13 @@
 ## Table of Contents
 
 1. [Introduction](#introduction)
-2. [Announcement slides](#announcement-slides)
-3. [Songs](#songs)
-4. [Sermon notes](#sermon-notes)
-5. [Extras](#extras)
+2. [Plan summary](#plan-summary)
+3. [Announcement slides](#announcement-slides)
+4. [Songs](#songs)
+5. [Sermon notes](#sermon-notes)
+6. [Extras](#extras)
     1. [Visuals notes](#visuals-notes)
-    2. [Plan summary](#plan-summary)
-    3. [Automations](#automations)
+    2. [Automations](#automations)
 
 ## Introduction
 
@@ -15,12 +15,22 @@ This is a guide to using Pro Presenter (Version 7) on the River’s Edge Communi
 This should feature everything you need to know in order to setup a full playlist for the service.
 A video introduction to ProPresenter is also available at https://www.youtube.com/watch?v=tb7UatDBGAI if you want more details.
 
+## Plan Summary
+
+The information you need to set up the playlist is available on Planning Center Online (https://services.planningcenteronline.com/dashboard/882849).
+However, the detailed plan has a lot of information that isn't strictly necessary for us.
+To simplify the basic process, a plan summary is automatically generated.
+You can use this to do the basic setup and then check the detailed plan to make sure you're not missing anything.
+
+![PlanSummary-1](https://github.com/user-attachments/assets/5c43d651-36cc-4e50-bf86-a58df12df687)
+![PlanSummary-2](https://github.com/user-attachments/assets/7a0cb88f-a4c1-4b0f-817f-cd60dc8379f5)
+
 ## Announcement Slides
 
 Let's start by adding slides for the announcements.
 This includes the announcement slides for the MC hosts as well as the rotating announcements shown at the beginning and end of the service.
 
-1. Download the announcement slides from Planning Center Online. The list of all files for today's service can be found by going to today's plan in Planning Center Online (https://services.planningcenteronline.com/dashboard/882849) and scrolling down to the "Plan Files" list at the bottom left. Please put them all in the `ProPresenter Assets` directory.
+1. Download the announcement slides from Planning Center Online. The list of all files for today's service can be found by going to today's plan in Planning Center Online and scrolling down to the "Plan Files" list at the bottom left. Please put them all in the `ProPresenter Assets` directory.
     > :bulb: NOTE
     >
     > The downloads normally happen automatically!
@@ -171,6 +181,14 @@ Finally, let's import the sermon notes.
 
 ### Visuals Notes
 
-### Plan Summary
+There will occasionally be notes for us on Planning Center Online, for example, asking for changes to the lyrics.
+Scan through the plan while looking at the "VISUALS" column.
+![VisualsNotes](https://github.com/user-attachments/assets/021de3c6-29e0-466c-b8ec-ac662a441c60)
 
 ### Automations
+
+There are some scripts to automatically download announcements, generate a plan summary, and so on.
+These should all run automatically when the computer starts.
+In case you need to re-run one of them (e.g., to get the up-to-date plan summary), simply go to the desktop and double-click the corresponding shortcut (in the upper right-hand corner).
+
+![Scripts](https://github.com/user-attachments/assets/3d595c50-1c13-4f4f-80af-2f897b8afe39)
