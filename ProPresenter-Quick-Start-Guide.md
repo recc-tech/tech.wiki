@@ -15,6 +15,8 @@ This is a guide to using Pro Presenter (Version 7) on the River’s Edge Communi
 This should feature everything you need to know in order to setup a full playlist for the service.
 A video introduction to ProPresenter is also available at https://www.youtube.com/watch?v=tb7UatDBGAI if you want more details.
 
+After you've set up the plan, use the checklist to ensure you're not forgetting anything: https://github.com/recc-tech/tech/labels/foh_setup_checklist.
+
 ## Plan Summary
 
 The information you need to set up the playlist is available on Planning Center Online (https://services.planningcenteronline.com/dashboard/882849).
