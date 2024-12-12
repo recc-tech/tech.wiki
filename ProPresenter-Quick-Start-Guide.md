@@ -17,6 +17,9 @@ A video introduction to ProPresenter is also available at https://www.youtube.co
 
 ## Announcement Slides
 
+We need to add slides for the announcements.
+This includes the announcement slides for the MC hosts as well as the rotating announcements shown at the beginning and end of the service.
+
 1. Download the announcement slides from Planning Center Online. The list of all files for today's service can be found by going to today's plan in Planning Center Online (https://services.planningcenteronline.com/dashboard/882849) and scrolling down to the "Plan Files" list at the bottom left. Please put them all in the `ProPresenter Assets` directory.
     > :bulb: NOTE
     >
@@ -29,7 +32,10 @@ A video introduction to ProPresenter is also available at https://www.youtube.co
 2. Drag and drop the slides into ProPresenter, *between* two existing slides.
     ![Announcements-Import](https://github.com/user-attachments/assets/7b45c5a4-04ac-4849-9a50-b1446800921d)
 
-3. Add the "No NDI" look to all the announcement slides. For a small number of slides, you can drag the look from the "Macros" pane at the bottom right-hand corner of the app. If there are many slides, you can apply the look to all of them at once by selecting them all, right-clicking, and then clicking Add Action > Macro > No NDI. 
+3. Add the "No NDI" look to all the announcement slides.
+    - For a small number of slides, you can drag the look from the "Macros" pane at the bottom right-hand corner of the app.
+    - If there are many slides, you can apply the look to all of them at once by selecting them all, right-clicking, and then clicking Add Action > Macro > No NDI. 
+
     ![Announcements-Look](https://github.com/user-attachments/assets/acf8604d-bf37-4284-ba59-abc5da832d3e)
 
 4. The rotating announcements shown at the beginning and end of the service work similarly, except that we also want to set a timer so that ProPresenter automatically cycles through them. Select all the slides, right-click, and click on "Go to Next Timer..." Set the delay to eight seconds for slides with a QR code and five seconds for slides without a QR code.
