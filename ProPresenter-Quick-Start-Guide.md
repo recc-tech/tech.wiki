@@ -26,13 +26,13 @@ This includes the announcement slides for the MC hosts as well as the rotating a
     > The downloads normally happen automatically!
     > Just check the `ProPresenter Assets` directory.
 
-    <details><summary>:camera: <i>SHOW IMAGES</i></summary>
+    <details><summary>:camera: $${\color{SpringGreen} \textnormal{Show Images}}$$</summary>
         <img src="https://github.com/user-attachments/assets/738e2584-7804-4807-b720-a3919b7d7bae" />
         <img src="https://github.com/user-attachments/assets/66136570-4249-4414-8a4a-3a4b49c6b0a1" />
     </details>
 
 2. Drag and drop the slides into ProPresenter, *between* two existing slides.
-    <details><summary>:camera: <i>SHOW IMAGES</i></summary>
+    <details><summary>:camera: $${\color{SpringGreen} \textnormal{Show Images}}$$</summary>
         <img src="https://github.com/user-attachments/assets/7b45c5a4-04ac-4849-9a50-b1446800921d" />
     </details>
 
@@ -40,12 +40,12 @@ This includes the announcement slides for the MC hosts as well as the rotating a
     - For a small number of slides, you can drag the look from the "Macros" pane at the bottom right-hand corner of the app.
     - If there are many slides, you can apply the look to all of them at once by selecting them all, right-clicking, and then clicking Add Action > Macro > No NDI. 
 
-    <details><summary>:camera: <i>SHOW IMAGES</i></summary>
+    <details><summary>:camera: $${\color{SpringGreen} \textnormal{Show Images}}$$</summary>
         <img src="https://github.com/user-attachments/assets/acf8604d-bf37-4284-ba59-abc5da832d3e" />
     </details>
 
 4. The rotating announcements shown at the beginning and end of the service work similarly, except that we also want to set a timer so that ProPresenter automatically cycles through them. Select all the slides, right-click, and click on "Go to Next Timer..." Set the delay to eight seconds for slides with a QR code and five seconds for slides without a QR code.
-    <details><summary>:camera: <i>SHOW IMAGES</i></summary>
+    <details><summary>:camera: $${\color{SpringGreen} \textnormal{Show Images}}$$</summary>
         <img src="https://github.com/user-attachments/assets/09e50709-e93f-4271-b46a-22bc96311c9d" />
         <img src="https://github.com/user-attachments/assets/83fc71a6-e545-4c20-ae25-fad222bc5052" />
     </details>
@@ -62,7 +62,7 @@ This includes the announcement slides for the MC hosts as well as the rotating a
 Next, let's add lyrics for each song.
 
 1. Find the song you want to import. Ideally you'll be given a "CCLI number," which uniquely identifies a song (it turns out that there are many songs with the same title!). If you don't have the CCLI number you can use the title instead, but be careful to import the right song.
-    <details><summary>:camera: <i>SHOW IMAGES</i></summary>
+    <details><summary>:camera: $${\color{SpringGreen} \textnormal{Show Images}}$$</summary>
         <img src="https://github.com/user-attachments/assets/762d11f9-ac92-46cd-82fd-eeda49d7efed" />
         <img src="https://github.com/user-attachments/assets/0f248c30-a90d-41c2-b29d-e82e2f65bd01" />
     </details>
@@ -74,14 +74,14 @@ Next, let's add lyrics for each song.
         2. Click "Add to Playlist."
         3. In the playlist at the left-hand side of the app, drag the newly-imported song to the right place.
 
-        <details><summary>:camera: <i>SHOW IMAGES</i></summary>
+        <details><summary>:camera: $${\color{SpringGreen} \textnormal{Show Images}}$$</summary>
             <img src="https://github.com/user-attachments/assets/15d2fdca-7f7e-49d1-831a-d99a7bdb8e4b" />
         </details>
 
     2. If the song is not in our libraries, search CCLI for it instead (the second button).
         1. Click "Import."
 
-            <details><summary>:camera: <i>SHOW IMAGES</i></summary>
+            <details><summary>:camera: $${\color{SpringGreen} \textnormal{Show Images}}$$</summary>
                 <img src="https://github.com/user-attachments/assets/05e3c941-817a-4dfa-8fbd-3c5143b700e3" />
             </details>
 
@@ -90,21 +90,21 @@ Next, let's add lyrics for each song.
             - Library "ProPresenter 7 Media"
             - Playlist: "Sunday Gathering"
 
-            <details><summary>:camera: <i>SHOW IMAGES</i></summary>
+            <details><summary>:camera: $${\color{SpringGreen} \textnormal{Show Images}}$$</summary>
                 <img src=https://github.com/user-attachments/assets/0cb5ff8b-5b2d-4170-a796-6a5e921e4975"" />
             </details>
 
         3. In the playlist at the left-hand side of the app, drag the newly-imported song to the right place.
 
         4. Add a background slide by clicking the "Media" button at the top right-hand corner of the app, dragging the background you want into the presentation, and closing the "Media" tab.
-            <details><summary>:camera: <i>SHOW IMAGES</i></summary>
+            <details><summary>:camera: $${\color{SpringGreen} \textnormal{Show Images}}$$</summary>
                 <img src="https://github.com/user-attachments/assets/21e008d0-50ae-4651-b9c1-cfe123dbdfb9" />
             </details>
 
         5. Add the "No NDI" look to the background slide.
         6. Add the "Lyrics" look to every other slide by selecting them, right-clicking, and clicking Add Action > Macro > Lyrics Look.
 
-            <details><summary>:camera: <i>SHOW IMAGES</i></summary>
+            <details><summary>:camera: $${\color{SpringGreen} \textnormal{Show Images}}$$</summary>
                 <img src="https://github.com/user-attachments/assets/9d1acc0c-8f52-4096-8c80-251ad76820a6" />
             </details>
 
@@ -118,13 +118,13 @@ Also notice how the background slide has the "No NDI" look (it's hard to see, bu
 Finally, let's import the sermon notes.
 
 1. Copy the notes.
-    <details><summary>:camera: <i>SHOW IMAGES</i></summary>
+    <details><summary>:camera: $${\color{SpringGreen} \textnormal{Show Images}}$$</summary>
         <img src="https://github.com/user-attachments/assets/762d11f9-ac92-46cd-82fd-eeda49d7efed" />
         <img src="https://github.com/user-attachments/assets/0adbd546-5c6c-46fd-9d63-5599feeeac0b" />
     </details>
 
 2. In ProPresenter, at the top left-hand corner, click File > Import > Text From Clipboard.
-    <details><summary>:camera: <i>SHOW IMAGES</i></summary>
+    <details><summary>:camera: $${\color{SpringGreen} \textnormal{Show Images}}$$</summary>
         <img src="https://github.com/user-attachments/assets/9ce27103-e39e-4c49-8082-3aef36818947" />
     </details>
 
@@ -133,12 +133,12 @@ Finally, let's import the sermon notes.
     - Library: ProPresenter 7 Media
     - Playlist: Sunday Gathering
 
-    <details><summary>:camera: <i>SHOW IMAGES</i></summary>
+    <details><summary>:camera: $${\color{SpringGreen} \textnormal{Show Images}}$$</summary>
         <img src="https://github.com/user-attachments/assets/8d321e81-2a72-44f9-b175-dbc257c1b1ce" />
     </details>
 
 4. Add the "Message" look to each slide. Select all the slides, right-click, and click Add Action > Macro > Message Look.
-    <details><summary>:camera: <i>SHOW IMAGES</i></summary>
+    <details><summary>:camera: $${\color{SpringGreen} \textnormal{Show Images}}$$</summary>
         <img src="https://github.com/user-attachments/assets/89342df9-ef8d-4220-bf62-56c904dd0720" />
     </details>
 
@@ -147,7 +147,7 @@ Finally, let's import the sermon notes.
     2. Select the translation (NLT, NIV, etc.).
     3. Type in the verse number.
     4. Select all the slides, right-click, and click "Copy."
-        <details><summary>:camera: <i>SHOW IMAGES</i></summary>
+        <details><summary>:camera: $${\color{SpringGreen} \textnormal{Show Images}}$$</summary>
             <img src="https://github.com/user-attachments/assets/9f611e44-ad71-456b-9cf4-ab6cd3ca6b80" />
         </details>
 
