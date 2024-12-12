@@ -32,6 +32,7 @@
 - [[Overview|FOH Visuals Overview]]
 - [[Troubleshooting|FOH Visuals Troubleshooting]]
 - [[ProPresenter Quick Start Guide]]
+- [[ProPresenter Quick Start Guide (Original)]]
 - [[ProPresenter Cheat Sheet]]
 - [[Setting the Appearance of ProPresenter Content (Looks and Themes)]]
 
