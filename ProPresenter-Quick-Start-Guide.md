@@ -26,21 +26,29 @@ This includes the announcement slides for the MC hosts as well as the rotating a
     > The downloads normally happen automatically!
     > Just check the `ProPresenter Assets` directory.
 
-    ![Announcements-PlanningCenter](https://github.com/user-attachments/assets/738e2584-7804-4807-b720-a3919b7d7bae)
-    ![Announcements-Directory](https://github.com/user-attachments/assets/66136570-4249-4414-8a4a-3a4b49c6b0a1)
+    <details><summary><i>SHOW IMAGES</i></summary>
+        <img src="https://github.com/user-attachments/assets/738e2584-7804-4807-b720-a3919b7d7bae" />
+        <img src="https://github.com/user-attachments/assets/66136570-4249-4414-8a4a-3a4b49c6b0a1" />
+    </details>
 
 2. Drag and drop the slides into ProPresenter, *between* two existing slides.
-    ![Announcements-Import](https://github.com/user-attachments/assets/7b45c5a4-04ac-4849-9a50-b1446800921d)
+    <details><summary><i>SHOW IMAGES</i></summary>
+        <img src="https://github.com/user-attachments/assets/7b45c5a4-04ac-4849-9a50-b1446800921d" />
+    </details>
 
 3. Add the "No NDI" look to all the announcement slides.
     - For a small number of slides, you can drag the look from the "Macros" pane at the bottom right-hand corner of the app.
     - If there are many slides, you can apply the look to all of them at once by selecting them all, right-clicking, and then clicking Add Action > Macro > No NDI. 
 
-    ![Announcements-Look](https://github.com/user-attachments/assets/acf8604d-bf37-4284-ba59-abc5da832d3e)
+    <details><summary><i>SHOW IMAGES</i></summary>
+        <img src="https://github.com/user-attachments/assets/acf8604d-bf37-4284-ba59-abc5da832d3e" />
+    </details>
 
 4. The rotating announcements shown at the beginning and end of the service work similarly, except that we also want to set a timer so that ProPresenter automatically cycles through them. Select all the slides, right-click, and click on "Go to Next Timer..." Set the delay to eight seconds for slides with a QR code and five seconds for slides without a QR code.
-    ![Announcements-Timer1](https://github.com/user-attachments/assets/09e50709-e93f-4271-b46a-22bc96311c9d)
-    ![Announcements-Timer2](https://github.com/user-attachments/assets/83fc71a6-e545-4c20-ae25-fad222bc5052)
+    <details><summary><i>SHOW IMAGES</i></summary>
+        <img src="https://github.com/user-attachments/assets/09e50709-e93f-4271-b46a-22bc96311c9d" />
+        <img src="https://github.com/user-attachments/assets/83fc71a6-e545-4c20-ae25-fad222bc5052" />
+    </details>
 
 5. We also need to ensure that ProPresenter cycles back to the beginning once it reaches the end of the rotating announcements list. Select *only* the last slide you want to show, right-click, select "Go to Next Timer," and check the checkbox that says "Loop to Beginning."
 
@@ -54,7 +62,9 @@ This includes the announcement slides for the MC hosts as well as the rotating a
 Next, let's add lyrics for each song.
 
 1. Find the song you want to import. Ideally you'll be given a "CCLI number," which uniquely identifies a song (it turns out that there are many songs with the same title!). If you don't have the CCLI number you can use the title instead, but be careful to import the right song.
-    ![Song-CCLI](https://github.com/user-attachments/assets/0f248c30-a90d-41c2-b29d-e82e2f65bd01)
+    <details><summary><i>SHOW IMAGES</i></summary>
+        <img src="https://github.com/user-attachments/assets/0f248c30-a90d-41c2-b29d-e82e2f65bd01" />
+    </details>
 
 2. Click on the "Search" button at the top left-hand corner of ProPresenter and paste the CCLI number.
     > :warning: Do not press ENTER, just give the app a few seconds to search.
@@ -63,33 +73,45 @@ Next, let's add lyrics for each song.
         2. Click "Add to Playlist."
         3. In the playlist at the left-hand side of the app, drag the newly-imported song to the right place.
 
-    ![Song-ImportLibrary](https://github.com/user-attachments/assets/15d2fdca-7f7e-49d1-831a-d99a7bdb8e4b)
+    <details><summary><i>SHOW IMAGES</i></summary>
+        <img src="https://github.com/user-attachments/assets/15d2fdca-7f7e-49d1-831a-d99a7bdb8e4b" />
+    </details>
 
     2. If the song is not in our libraries, search CCLI for it instead (the second button).
         1. Click "Import."
-        
-        ![Song-ImportNew1](https://github.com/user-attachments/assets/05e3c941-817a-4dfa-8fbd-3c5143b700e3)
+
+        <details><summary><i>SHOW IMAGES</i></summary>
+            <img src="https://github.com/user-attachments/assets/05e3c941-817a-4dfa-8fbd-3c5143b700e3" />
+        </details>
 
         2. Use the following settings:
             - 2 delimiters (i.e., 2 lines) per slide.
             - Library "ProPresenter 7 Media"
             - Playlist: "Sunday Gathering"
 
-        ![Song-ImportNew2](https://github.com/user-attachments/assets/0cb5ff8b-5b2d-4170-a796-6a5e921e4975)
+    <details><summary><i>SHOW IMAGES</i></summary>
+        <img src=https://github.com/user-attachments/assets/0cb5ff8b-5b2d-4170-a796-6a5e921e4975"" />
+    </details>
 
         3. In the playlist at the left-hand side of the app, drag the newly-imported song to the right place.
 
         4. Add a background slide by clicking the "Media" button at the top right-hand corner of the app, dragging the background you want into the presentation, and closing the "Media" tab.
 
-        ![Song-Media](https://github.com/user-attachments/assets/21e008d0-50ae-4651-b9c1-cfe123dbdfb9)
+        <details><summary><i>SHOW IMAGES</i></summary>
+            <img src="https://github.com/user-attachments/assets/21e008d0-50ae-4651-b9c1-cfe123dbdfb9" />
+        </details>
 
         5. Add the "No NDI" look to the background slide.
         6. Add the "Lyrics" look to every other slide by selecting them, right-clicking, and clicking Add Action > Macro > Lyrics Look.
 
-        ![Song-Look](https://github.com/user-attachments/assets/9d1acc0c-8f52-4096-8c80-251ad76820a6)
+        <details><summary><i>SHOW IMAGES</i></summary>
+            <img src="https://github.com/user-attachments/assets/9d1acc0c-8f52-4096-8c80-251ad76820a6" />
+        </details>
 
 Once you're done, the song should look something like this:
-![Song-Final](https://github.com/user-attachments/assets/67fa4bd3-f93a-40f9-84cb-2e45860c0101)
+<details><summary><i>SHOW IMAGES</i></summary>
+    <img src="https://github.com/user-attachments/assets/67fa4bd3-f93a-40f9-84cb-2e45860c0101" />
+</details>
 
 ## Sermon Notes
 
