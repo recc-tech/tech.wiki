@@ -3,9 +3,10 @@
 1. [Introduction](#introduction)
 2. [Plan summary](#plan-summary)
 3. [Announcement slides](#announcement-slides)
-4. [Songs](#songs)
-5. [Sermon notes](#sermon-notes)
-6. [Extras](#extras)
+4. [Videos](#videos)
+5. [Songs](#songs)
+6. [Sermon notes](#sermon-notes)
+7. [Extras](#extras)
     1. [Visuals notes](#visuals-notes)
     2. [Automations](#automations)
 
@@ -68,6 +69,16 @@ This includes the announcement slides for the MC hosts as well as the rotating a
 >
 > Make sure the MC host announcement slides don't have a timer!
 > Otherwise, ProPresenter will automatically advance to the next slide while the hosts are still talking.
+
+## Videos
+
+Videos should be downloaded and placed in the `ProPresenter Assets` directory, similarly to the announcements.
+However, to import a video into ProPresenter you must drag it directly into the playlist (at the bottom left-hand corner of the app).
+The video will be its own presentation.
+
+<details><summary>:camera: $${\color{SpringGreen} \textnormal{Show Images}}$$</summary>
+    <img src="https://github.com/user-attachments/assets/aa8a4864-4f00-4434-8c5a-2b94bb823327" />
+</details>
 
 ## Songs
 
