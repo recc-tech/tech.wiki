@@ -89,9 +89,9 @@ Next, let's add lyrics for each song.
             - Library "ProPresenter 7 Media"
             - Playlist: "Sunday Gathering"
 
-    <details><summary><i>SHOW IMAGES</i></summary>
-        <img src=https://github.com/user-attachments/assets/0cb5ff8b-5b2d-4170-a796-6a5e921e4975"" />
-    </details>
+        <details><summary><i>SHOW IMAGES</i></summary>
+            <img src=https://github.com/user-attachments/assets/0cb5ff8b-5b2d-4170-a796-6a5e921e4975"" />
+        </details>
 
         3. In the playlist at the left-hand side of the app, drag the newly-imported song to the right place.
 
