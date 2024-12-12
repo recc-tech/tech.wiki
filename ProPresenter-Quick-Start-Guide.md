@@ -8,3 +8,19 @@
     1. [[Visuals notes|#visuals-notes]]
     2. [[Plan summary|#plan-summary]]
     3. [[Automations|#automations]]
+
+## Introduction
+
+## Announcement Slides
+
+## Songs
+
+## Sermon Notes
+
+## Extras
+
+### Visuals Notes
+
+### Plan Summary
+
+### Automations
