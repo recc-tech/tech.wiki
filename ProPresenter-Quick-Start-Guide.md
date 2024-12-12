@@ -44,7 +44,52 @@ This includes the announcement slides for the MC hosts as well as the rotating a
 
 5. We also need to ensure that ProPresenter cycles back to the beginning once it reaches the end of the rotating announcements list. Select *only* the last slide you want to show, right-click, select "Go to Next Timer," and check the checkbox that says "Loop to Beginning."
 
+> :warning: IMPORTANT :warning:
+>
+> Make sure the MC host announcement slides don't have a timer!
+> Otherwise, ProPresenter will automatically advance to the next slide while the hosts are still talking.
+
 ## Songs
+
+Next, let's add lyrics for each song.
+
+1. Find the song you want to import. Ideally you'll be given a "CCLI number," which uniquely identifies a song (it turns out that there are many songs with the same title!). If you don't have the CCLI number you can use the title instead, but be careful to import the right song.
+    ![Song-CCLI](https://github.com/user-attachments/assets/0f248c30-a90d-41c2-b29d-e82e2f65bd01)
+
+2. Click on the "Search" button at the top left-hand corner of ProPresenter and paste the CCLI number.
+    > :warning: Do not press ENTER, just give the app a few seconds to search.
+    1. First, search in our libraries if the song has already been imported (the first button). If you find it:
+        1. Choose the version from the library "ProPresenter 7 Media."
+        2. Click "Add to Playlist."
+        3. In the playlist at the left-hand side of the app, drag the newly-imported song to the right place.
+
+    ![Song-ImportLibrary](https://github.com/user-attachments/assets/15d2fdca-7f7e-49d1-831a-d99a7bdb8e4b)
+
+    2. If the song is not in our libraries, search CCLI for it instead (the second button).
+        1. Click "Import."
+        
+        ![Song-ImportNew1](https://github.com/user-attachments/assets/05e3c941-817a-4dfa-8fbd-3c5143b700e3)
+
+        2. Use the following settings:
+            - 2 delimiters (i.e., 2 lines) per slide.
+            - Library "ProPresenter 7 Media"
+            - Playlist: "Sunday Gathering"
+
+        ![Song-ImportNew2](https://github.com/user-attachments/assets/0cb5ff8b-5b2d-4170-a796-6a5e921e4975)
+
+        3. In the playlist at the left-hand side of the app, drag the newly-imported song to the right place.
+
+        4. Add a background slide by clicking the "Media" button at the top right-hand corner of the app, dragging the background you want into the presentation, and closing the "Media" tab.
+
+        ![Song-Media](https://github.com/user-attachments/assets/21e008d0-50ae-4651-b9c1-cfe123dbdfb9)
+
+        5. Add the "No NDI" look to the background slide.
+        6. Add the "Lyrics" look to every other slide by selecting them, right-clicking, and clicking Add Action > Macro > Lyrics Look.
+
+        ![Song-Look](https://github.com/user-attachments/assets/9d1acc0c-8f52-4096-8c80-251ad76820a6)
+
+Once you're done, the song should look something like this:
+![Song-Final](https://github.com/user-attachments/assets/67fa4bd3-f93a-40f9-84cb-2e45860c0101)
 
 ## Sermon Notes
 
