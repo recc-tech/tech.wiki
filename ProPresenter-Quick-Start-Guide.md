@@ -125,7 +125,7 @@ Also notice how the background slide has the "No NDI" look (it's hard to see, bu
 
 ## Sermon Notes
 
-Finally, let's import the sermon notes.
+Finally, let's make slides for the sermon notes.
 
 1. Copy the notes.
     <details><summary>:camera: $${\color{SpringGreen} \textnormal{Show Images}}$$</summary>
