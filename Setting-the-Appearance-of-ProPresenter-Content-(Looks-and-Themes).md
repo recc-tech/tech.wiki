@@ -41,12 +41,13 @@ To edit the theme, go to More (the ... icon next to the reflow editor) > Theme E
 
 ### Looks
 
-| Look          | Auditorium Theme Slide | Auditorium Layers | NDI Theme Slide            | NDI Layers |
-| ------------- | ---------------------- | ----------------- | -------------------------- | ---------- |
-| Lyrics        | RECC Lyric             | Slide + media     | RECC Lower Third Lyric     | Slide only |
-| Message Notes | RECC Message           | Slide + media     | RECC Lower Third Message   | Slide only |
-| Scripture     | RECC Scripture         | Slide + media     | RECC Lower Third Scripture | Slide only |
-| No NDI        | None                   | Slide + media     | None                       | None       |
+| Look           | Auditorium Theme Slide | Auditorium Layers | NDI Theme Slide            | NDI Layers |
+| -------------- | ---------------------- | ----------------- | -------------------------- | ---------- |
+| Lyrics Text    | RECC Lyric             | Slide + media     | RECC Lower Third Lyric     | Slide only |
+| Lyrics Cleared | ?                      | Media only        | ?                          | None       |
+| Message Notes  | RECC Message           | Slide + media     | RECC Lower Third Message   | Slide only |
+| Scripture      | RECC Scripture         | Slide + media     | RECC Lower Third Scripture | Slide only |
+| No NDI         | None                   | Slide + media     | None                       | None       |
 
 To edit the looks, go to Screens (at the very top of the page) > Edit Looks...
 
