@@ -18,7 +18,7 @@
     - [[Creating Events on Church Online Platform]]
     - [[Creating Live Events on BoxCast]]
     - [[Publishing Sermon Notes to Church Online Platform]]
-    - [[Setting up in the Annex]]
+    - [[Setting up Tech in the Annex for Children's Ministry]]
     - [[Downloading Videos With youtube-dl|Using youtube-dl]]
 - After the gathering:
     - [[Using the MCR Teardown Script|MCR Teardown Script]]
