@@ -13,12 +13,10 @@ This page outlines the procedure for setting up tech for content playback for Ch
 ## Steps
 
 1. Copy the Kids Connection video file to the laptop using a USB drive. There is a dedicated drive always available for this purpose at the MCR Visuals workstation plugged into a USB hub.
-2. Bring the laptop *and charger* to the Annex.
+2. Bring the laptop to the Annex.
 3. Set up the laptop and monitor:
     1. Plug in the extension cord that supplies power to the monitor.
-    2. Charge the laptop off of that extension cord or mains power.
-    3. Plug the speakers into the extension cord and connect them to the laptop's sound output port, if required.
-    4. Connect the laptop to the monitor using the HDMI cable.
-    5. Turn on the monitor, lower the speakers (if in use), and test video file playback using the VLC application. 
-    6. Rewind the playback head to the beginning of the file.
+    2. Connect the laptop to the monitor using the HDMI cable.
+    3. Turn on the monitor and test video file playback using the VLC application. 
+    4. Rewind the playback head to the beginning of the file.
 4. After the gathering, tear down in the Annex and return the HP Pavilion to the MCR. Ensure it is charging and connected to Ethernet in its designated spot on the shelf in anticipation of performing Windows updates.
