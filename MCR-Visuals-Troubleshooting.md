@@ -34,7 +34,7 @@ If there is not enough time or the gathering is already underway, try putting so
 
 ## There's no sound coming from the sound station
 
-- Check that the sound station is sending sound (look at the LR level). If not, you need to fix this at the sound station: turn up the LR level, make sure LR is unmuted, unmute the DCAs, etc.
+- Check that the sound station is sending sound (look at the "Matrix 1" and "Matrix 2" channels). If not, you need to fix this at the sound station: turn up the sliders for Matrix 1/2, make sure Matrix 1/2 are unmuted, unmute the DCAs, etc.
 - Reset the "Audio IN 1-2" input.
 - Unplug the sound USB cable and plug it back in.
 
