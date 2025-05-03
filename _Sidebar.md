@@ -34,7 +34,3 @@
 - [[ProPresenter Quick Start Guide]]
 - [[ProPresenter Cheat Sheet]]
 - [[Setting the Appearance of ProPresenter Content (Looks and Themes)]]
-
-## :gear: Scripts
-
-- [[Finding the Service Type for a Plan]]
