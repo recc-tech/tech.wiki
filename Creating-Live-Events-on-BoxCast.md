@@ -2,6 +2,11 @@
 
 This article is meant to structure the creation of new live events on BoxCast. If you would like to create rebroadcasts on BoxCast, see the article for [[creating rebroadcasts on BoxCast]]. If you would like to create events on Church Online Platform, see the article for [[creating events on Church Online Platform]].
 
+## Table of Contents
+
+- [Checking existing events](#checking-existing-events)
+- [Scheduling new events](#scheduling-new-events)
+
 ## Checking Existing Events
 
 1. Navigate to the Broadcasts page on BoxCast (https://dashboard.boxcast.com/broadcasts).
