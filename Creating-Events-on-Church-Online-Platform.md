@@ -14,7 +14,6 @@ This article is meant to structure the creation of new events on Church Online P
 2. Next to the event you want to check, click "Add Content" or "Edit Content".
 
 3. Set up the event as follows.
-
 ![COP Main Service](https://github.com/user-attachments/assets/c09288db-2385-4e7d-9426-7db7be8b1620)
 
 > :warning: __Important!__  \
@@ -24,10 +23,10 @@ This article is meant to structure the creation of new events on Church Online P
 > Also, ensure that the video starts at least 5 minutes before the service begins. This is so that the five minute countdown is streamed to end users, and so that those who attend the online event early have something to watch. Even if no content is being actively received and transcoded by boxcast, the embed code is dynamic and will inform users that the stream has not yet started, but will momentarily. 
 
 4. Define the event's video source. Ensure the "embed code" radio button is active. 
-
-![COP Interface 4](https://user-images.githubusercontent.com/43655839/169722573-7c5ad75b-f8d5-4e32-9050-fbe466458326.jpg)
+![COP Embed Code](https://github.com/user-attachments/assets/6e75f606-7cc5-4d14-bb4e-e0e3b5bcda96)
 
 The easiest way to find the embed code is to look at a previous service on Church Online Platform.
+
 Alternatively, the code can be found on BoxCast:
 
 1. Log in to BoxCast using the owner account (lorenzo@riversedge.life).
