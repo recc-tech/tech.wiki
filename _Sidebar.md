@@ -22,7 +22,6 @@
     - [[Downloading Videos With youtube-dl|Using youtube-dl]]
 - After the gathering:
     - [[Using the MCR Teardown Script|MCR Teardown Script]]
-    - [[Creating Rebroadcasts on BoxCast]]
     - [[Copying the Vimeo Link to Church Online Platform]]
     - [[Deleting Outdated Assets on Planning Center Online]]
     - [[Editing Captions]] (OUTDATED)
