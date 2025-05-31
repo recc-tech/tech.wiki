@@ -33,7 +33,7 @@ If you would like to create events on Church Online Platform, see the article fo
 2. Set the Start Date of the event. Typically, this will be a Sunday. Click on the calendar icon to open a date picker. 
 3. Set the Start Time to **10:00 AM**.
 4. Set the End Time to **10:25 AM**.
-5. Select a Recurrence Pattern that is _weekly_, ending after _10_ occurrences.
+5. Select a Recurrence Pattern that is _weekly_ and lasts about two months.
 6. Name the event `Kid's Connection LIVE: [date]`. When the event is created, the `[date]` will automatically be replaced by the scheduled date of the event (_as long as the event is recurring_).
 7. Set the Source to **Primary RECC Stream**. 
 8. Set the Video Resolution to **1080p**. This must match the vMix program output resolution.
@@ -63,7 +63,7 @@ If you would like to create events on Church Online Platform, see the article fo
 2. Set the Start Date of the event. Typically, this will be a Sunday. Click on the calendar icon to open a date picker. 
 3. Set the Start Time to **10:25 AM**.
 4. Set the End Time to **12:00 PM**.
-5. Select a Recurrence Pattern that is _weekly_, ending after _10_ occurrences.
+5. Select a Recurrence Pattern that is _weekly_ and lasts about two months.
 6. Name the event `Sunday Gathering LIVE: [date]` if the event is held on a Sunday morning, or `Special Event LIVE: Worship Night [date]` if the event is not held on a Sunday but primarily features original content, in this case a worship event held on a weeknight. The `[date]` will automatically be replaced by the date of the event (as long as the event is recurring).
 7. Ignore the Description and Preview Image elements.
 
