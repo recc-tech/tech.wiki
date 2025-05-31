@@ -32,7 +32,8 @@ This may be an issue with the theme applied to the image. To confirm, try changi
 - If the power light on the projector is on:
     - Check that the audience screen is turned on in ProPresenter.
     - Unplug the projector's input cable and plug it back in.
-    - Check that the Mac's display settings are correct (duplicate instead of extend, right?).
+    - Check that the Mac's display settings are correct. There should be a screen called "HDMI Matrix" and it should be extended, not duplicated.
+    - Check in ProPresenter's settings that the output is being sent to "HDMI Matrix."
 - If the power light on the projector is _not_ on:
     - Press the white ON/OFF button on the side of the projector.
     - Check that the black power switch on the other side of the projector is set to ON.
