@@ -2,11 +2,16 @@ This article describes steps you can take to try solving issues you may encounte
 
 ## Table of Contents
 
+- [Function keys are not working as expected](#function-keys-are-not-working-as-expected)
 - [Newly-imported images are covered by text boxes, shapes, etc.](#newly-imported-images-are-covered-by-text-boxes-shapes-etc)
 - [The slides don't look right (either on the projectors or on the livestream)](#the-slides-dont-look-right-either-on-the-projectors-or-on-the-livestream)
 - [Nothing is showing up on the projectors](#nothing-is-showing-up-on-the-projectors)
 - [The projectors are flickering](#the-projectors-are-flickering)
 - [The NDI output doesn't have a transparent background](#the-ndi-output-doesnt-have-a-transparent-background)
+
+## Function keys are not working as expected
+
+You may need to hold `Fn` and then press `Esc`. A little lock icon should pop up.
 
 ## Newly-imported images are covered by text boxes, shapes, etc.
 
