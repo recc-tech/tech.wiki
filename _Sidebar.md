@@ -16,7 +16,7 @@
 - Before the gathering:
     - [[Generating Backup Slides]]
     - [[Creating Events on Church Online Platform]]
-    - [[Creating Live Events on BoxCast]]
+    - [[Creating Events on BoxCast]]
     - [[Publishing Sermon Notes to Church Online Platform]]
     - [[Setting up Tech in the Annex for Children's Ministry|Setting up in the Annex]]
     - [[Downloading Videos With youtube-dl|Using youtube-dl]]
