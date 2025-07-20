@@ -53,3 +53,13 @@ This may be an issue with the theme applied to the image. To confirm, try changi
 - Check that the ProPresenter setting for sending an alpha channel is turned on (in Screens > Configure Screens?).
 - Check that the slide itself has a transparent background.
 - Check that the theme slide used by the current look has a transparent background. See the article on [[looks and themes|Setting the Appearance of ProPresenter Content (Looks and Themes)]] for guidance.
+
+## Python wants to use your confidential information stored in "recc_tech_mcr_teardown" in your keychain
+
+- Sign in to Keychain Access (use the Mac sign-in password).
+- Go to login.
+- Find and open recc_tech_mcr_teardown entries (there are two: one for planning_center_app_id and one for planning_center_secret).
+- > Copy and paste the passwords for each into a text document, making sure to label which password is for planning_center_app_id and which is for planning_center_secret. When prompted for the password, enter the Mac sign-in password. You might be prompted to enter it twice.
+- Delete both recc_tech_mcr_teardown entries from Keychain Access after copying and pasting the passwords into a text document.
+- Now run the planning centre script again. You will be asked to provide the planning centre app id and secret. Enter the passwords for planning_center_app_id and for planning_center_secret. The script should now execute without a problem.
+- > No need to worry about the items deleted in Keychain Access. After entering the planning centre id and secret, Keychain Access will now contain new versions.
