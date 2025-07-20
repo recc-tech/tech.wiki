@@ -1,6 +1,6 @@
 ## Introduction
 
-This article is meant to structure the creation of new events on Church Online Platform. If you would like to create events on BoxCast, see the articles for [[creating live events on BoxCast|Creating Live Events on BoxCast]].
+This article is meant to structure the creation of new events on Church Online Platform. If you would like to create events on BoxCast, see the articles for [[creating events on BoxCast|Creating Events on BoxCast]].
 
 > :bulb: Note :bulb:
 >
