@@ -8,6 +8,7 @@ This article describes steps you can take to try solving issues you may encounte
 - [Nothing is showing up on the projectors](#nothing-is-showing-up-on-the-projectors)
 - [The projectors are flickering](#the-projectors-are-flickering)
 - [The NDI output doesn't have a transparent background](#the-ndi-output-doesnt-have-a-transparent-background)
+- [Python wants to use your confidential information stored in "recc_tech_mcr_teardown" in your keychain](#python-wants-to-use-your-confidential-information-stored-in-recc_tech_mcr_teardown-in-your-keychain)
 
 ## Function keys are not working as expected
 
