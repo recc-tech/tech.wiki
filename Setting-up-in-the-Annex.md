@@ -2,7 +2,10 @@ This page outlines the procedure for setting up tech for content playback for Ch
 
 ## Device, Account and Credentials
 
-- On the HP Pavilion, log in to the `Visuals` account using the correct PIN number written on the sticky note on the body of the device. This is a shared device, so you may need to log out of an account that is already logged in.
+- On the HP Pavilion, log in to the `Visuals` account using the password written on the sticky note on the body of the device. This is a shared device, so you may need to log out of an account that is already logged in. 
+
+> [!CAUTION]
+> Do not simply use an already logged-in account--ensure you log in to the `Visuals` account.
 
 ## Locations
 
