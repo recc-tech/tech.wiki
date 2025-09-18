@@ -32,3 +32,7 @@
 - [[ProPresenter Quick Start Guide]]
 - [[ProPresenter Cheat Sheet]]
 - [[Setting the Appearance of ProPresenter Content (Looks and Themes)]]
+
+## Community Hall
+
+- [[Community Hall Sound Setup]]
