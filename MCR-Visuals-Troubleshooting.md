@@ -4,6 +4,7 @@ This page lists some problems that have been encountered at the MCR visuals stat
 
 - [The PTZ cameras aren't working](#the-ptz-cameras-arent-working)
 - [The video from the PTZ cameras is laggy](#the-video-from-the-ptz-cameras-is-laggy)
+- [Cam 4 isn't working](#cam-4-isnt-working)
 - [There's no sound coming from the sound station](#theres-no-sound-coming-from-the-sound-station)
 - [A Windows update failed](#a-windows-update-failed)
 - [The external output isn't showing up on the monitors](#the-external-output-isnt-showing-up-on-the-monitors)
@@ -31,6 +32,11 @@ The NDI Analysis program can be used to debug camera issues. In NDI Analysis, ru
 If there is enough time before the gathering starts, consider restarting the network switch. Ask Josiah about this.
 
 If there is not enough time or the gathering is already underway, try putting some less frequently-used sources (e.g., the center camera) on low-bandwidth mode. Occasionally this reduces the lag on the other sources.
+
+## Cam 4 isn't working
+
+- Try unplugging the black "BirdDog" box and plugging it back in
+    - IMPORTANT: unplug *everything* at once, do not unplug and plug back one at a time
 
 ## There's no sound coming from the sound station
 
