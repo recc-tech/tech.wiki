@@ -1,8 +1,8 @@
 # Welcome!
 
-Welcome to the River's Edge Production Team wiki!
+Welcome to the Rivers Production Team wiki!
 
-The goal of this wiki is to document all audio and visual systems and procedures encountered by members of the Production Team. 
+The goal of this wiki is to document all audio, visual and technical systems and procedures managed by members of the Production Team. 
 
 Check out the sidebar for articles organised by station. If you do not see what you are looking for, try searching all articles in the wiki by clicking on **Pages** (above the sidebar) and entering a keyword in the text input field. 
 
