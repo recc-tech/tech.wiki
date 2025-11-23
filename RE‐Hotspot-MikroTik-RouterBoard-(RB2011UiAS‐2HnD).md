@@ -16,8 +16,6 @@ This MikroTik (`RB2011UiAS-2HnD`) provides a **guest Wi-Fi hotspot** that is:
    (prevents guests from discovering building devices: Netgear switches, sound consoles, wireless mic receivers, racks, etc.)
 3. **Simple to administer and recover**
 
----
-
 ## 2. Hardware + Software Inventory
 
 * **Model**: MikroTik RouterBoard `RB2011UiAS-2HnD`
@@ -32,7 +30,7 @@ This MikroTik (`RB2011UiAS-2HnD`) provides a **guest Wi-Fi hotspot** that is:
   * `wlan1` in **ap-bridge** mode
   * SSID: **RE Hotspot** (sometimes shown as `RE_Hotspot`)
 
----
+
 
 ## 3. Logical Topology (High Level)
 
@@ -57,8 +55,6 @@ This MikroTik (`RB2011UiAS-2HnD`) provides a **guest Wi-Fi hotspot** that is:
 
 **Guests live ONLY on 192.168.50.0/24** and are **NATed out via Wan**.
 **Admins live ONLY on 192.168.88.0/24** and can manage the router.
-
----
 
 ## 4. Interfaces, Bridges, and Membership
 
@@ -88,8 +84,6 @@ This MikroTik (`RB2011UiAS-2HnD`) provides a **guest Wi-Fi hotspot** that is:
 * multiple ether ports → `bridge`
 * `Wan` (`ether1`) is **NOT** in any bridge.
 
----
-
 ## 5. IP Addressing Plan
 
 ### 5.1 Admin / Wired LAN
@@ -115,8 +109,6 @@ This MikroTik (`RB2011UiAS-2HnD`) provides a **guest Wi-Fi hotspot** that is:
 
   * e.g., `192.168.0.193/24` (dynamic)
 
----
-
 ## 6. DHCP Configuration
 
 ### 6.1 Guest DHCP (wirelessBridge)
@@ -137,8 +129,6 @@ This MikroTik (`RB2011UiAS-2HnD`) provides a **guest Wi-Fi hotspot** that is:
   * `gateway=192.168.88.1`
   * `dns-server=192.168.88.1,1.1.1.1`
 
----
-
 ## 7. Routing + NAT
 
 ### 7.1 Default Route
@@ -158,8 +148,6 @@ One explicit NAT rule exists:
   * `action=masquerade`
 
 This is what gives guests Internet while keeping them unroutable from upstream.
-
----
 
 ## 8. Firewall Rules (Security + Schedule)
 
@@ -192,8 +180,6 @@ Implementation:
   * time window `0h1m-6h29m, mon–sat`
   * action `drop`
 
----
-
 ## 9. Time Sync (Critical for Schedule)
 
 This router uses RouterOS v6 SNTP/NTP client.
@@ -220,18 +206,9 @@ Verification commands:
 /log print where topics~"ntp"
 ```
 
----
+## 10. Services
 
-## 10. Services / Platform Hardening
-
-### 10.1 Disabled services (attack surface reduced)
-
-* telnet
-* ftp
-* api
-* api-ssl
-
-### 10.2 Restricted services (mgmt subnet only)
+### 10.1 Restricted services (mgmt subnet only)
 
 * ssh → `192.168.88.0/24`
 * winbox → `192.168.88.0/24` (if enabled)
@@ -243,7 +220,7 @@ Check with:
 /ip service print
 ```
 
-### 10.3 MAC-level admin limited to LAN
+### 10.2 MAC-level admin limited to LAN
 
 MAC telnet / mac-winbox only on LAN list:
 
@@ -254,15 +231,11 @@ MAC telnet / mac-winbox only on LAN list:
 
 This prevents guests from discovering/administering device over L2.
 
----
-
 ## 11. Access / Administration (Redundant Paths)
 
 ### Access Rule of Thumb:
 
 Try the simplest method first; fall back only if needed.
-
----
 
 ### 11.1 Normal Access (recommended)
 
@@ -276,17 +249,13 @@ Try the simplest method first; fall back only if needed.
    * `http://192.168.88.1`
 5. Login with admin credentials.
 
----
-
 ### 11.2 SSH Access (CLI)
 
 From admin LAN:
 
 ```bash
-ssh josiah@192.168.88.1
+ssh joss@192.168.88.1
 ```
-
----
 
 ### 11.3 Emergency Access (if IP access breaks)
 
@@ -323,8 +292,6 @@ Factory defaults after reset:
 * SSID defaults restored
 * **Schedule + isolation erased** → must reapply config.
 
----
-
 ## 12. Routine Maintenance
 
 ### 12.1 Backup config
@@ -344,8 +311,6 @@ Store exported text in your documentation repo.
 /system ntp client print
 /ip firewall filter print where comment~"GUEST SCHEDULE"
 ```
-
----
 
 ## 13. Common Configuration Changes
 
@@ -370,8 +335,6 @@ Example to *change time window*:
 ### 13.3 Add another guest AP
 
 Add wireless interface to `wirelessBridge` and ensure it uses the same security profile & SSID policy.
-
----
 
 # 14. Troubleshooting (Quick Triage)
 
@@ -419,8 +382,6 @@ Add wireless interface to `wirelessBridge` and ensure it uses the same security 
      /ping 8.8.8.8 interface=Wan
      ```
 
----
-
 ## Symptom B: “Admin laptop gets self-assigned IP on Ethernet”
 
 Means **no DHCP on admin LAN** or wrong port.
@@ -433,8 +394,6 @@ Means **no DHCP on admin LAN** or wrong port.
    ```
 3. If missing, recreate admin DHCP on bridge.
 
----
-
 ## Symptom C: “Cannot ping / open 192.168.88.1”
 
 1. Confirm laptop IP:
@@ -446,8 +405,6 @@ Means **no DHCP on admin LAN** or wrong port.
    /ip address print where address~"192.168.88.1"
    ```
 3. If IP access still blocked, use MAC Telnet.
-
----
 
 ## Symptom D: “Guests can see building devices”
 
@@ -465,8 +422,6 @@ This should never happen if isolation rule exists.
    ```
 
 If missing, re-add immediately.
-
----
 
 ## Symptom E: “Schedule seems wrong”
 
@@ -487,13 +442,7 @@ If missing, re-add immediately.
    /ip firewall filter print stats where comment~"GUEST SCHEDULE"
    ```
 
----
-
 ## Symptom F: Total lockout
 
 Use **MAC Telnet from LAN**.
 If MAC tools fail, do hardware reset and reapply config from backup export.
-
----
-
-If you want, I can also turn this into a “single-page quickstart” plus a separate “full config export with annotations” for your repo.
