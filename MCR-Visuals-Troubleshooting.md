@@ -11,6 +11,7 @@ This page lists some problems that have been encountered at the MCR visuals stat
 - [A custom script failed to start](#a-custom-script-failed-to-start)
 - [The Vimeo video is stuck on "Upload pending"](#the-vimeo-video-is-stuck-on-upload-pending)
 - [Failed to connect to vMix](#failed-to-connect-to-vmix)
+- [Camera 4 is all black in vMix](#camera-4-is-all-black-in-vmix)
 
 ## The PTZ cameras aren't working
 
