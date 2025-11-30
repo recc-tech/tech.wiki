@@ -86,7 +86,7 @@ To find the latest URL:
 8. Retry the task that failed.
 9. Ask Louis or Josiah to commit the change and push it to GitHub so that it will still apply in future weeks.
 
-## Camera 4 is not appearing in vMix
+## Camera 4 is all black in vMix
 
 If input 4 ("NDI BIRDDOG-B2354 (HDMI)") is black:
 1. Check that cam 4 (the big camera at the FOH booth) is indeed on.
