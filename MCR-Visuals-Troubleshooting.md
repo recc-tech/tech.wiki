@@ -85,3 +85,9 @@ To find the latest URL:
 7. To make the script read the updated configuration, press the "Reload Config" button at the top right-hand corner of the script window (or, if that doesn't work, restart the script).
 8. Retry the task that failed.
 9. Ask Louis or Josiah to commit the change and push it to GitHub so that it will still apply in future weeks.
+
+## Camera 4 is not appearing in vMix
+
+If input 4 ("NDI BIRDDOG-B2354 (HDMI)") is black:
+1. Check that cam 4 (the big camera at the FOH booth) is indeed on.
+2. Try unplugging the BirdDog tally light box. IMPORTANT: you must unplug all cables at once, wait a few seconds, and then plug everything back in. Unplugging and then plugging back in for one cable at a time will not work.
