@@ -1,5 +1,3 @@
-# Using yt-dlp
-
 ## Introduction
 
 This article covers how to use **yt-dlp** to download online videos.
