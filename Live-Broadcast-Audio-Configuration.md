@@ -46,11 +46,13 @@ This section details the one-time routing configuration required on the Mac Mini
 6. Navigate to the **General** tab within Audio Settings.
 7. Verify **Software Monitoring** is enabled.
 
-### C. NDI Scan Converter Configuration
+### C. NDI Scan Converter Configuration [TO BE CONFIRMED/TESTED FURTHER]
 1. Launch **NDI Scan Converter**.
 2. Click the NDI icon in the macOS menu bar.
 3. Navigate to the **Audio** dropdown and select **BlackHole 2ch**.
 4. Navigate to the **Video** dropdown and select **None** (to save network bandwidth, as only audio is required).
+
+> These instructions refer to a version of NDI Scan Converter as seen on Windows. On MacOS, we end up relying on entire desktop capture and using the default system input as audio source. It is in Vmix that we explicitly ignore the video source and only fetch the audio source by selecting the "audio only" option. This capture method does entail that *any* audio from MacOS will be captured, including system sound effects, so all such system sounds ought to be muted. This requires further testing, though.
 
 ---
 
