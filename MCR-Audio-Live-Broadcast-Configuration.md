@@ -15,7 +15,7 @@ The audio travels through four distinct routing stages before hitting the broadc
 1.  **Stagebox to Console:** DL32 Stagebox routes multitrack audio to the M32C console via AES50A.
 2.  **Console to DAW (Input):** M32C acts purely as a passthrough, sending 32 channels of unmixed audio to the Mac Mini via the DN32-USB expansion card over USB.
 3.  **DAW to Virtual/Physical Split (Output):** Logic Pro mixes the audio and sends the master stereo bus to a macOS "Multi-Output Device" virtual audio channel. This device forks the audio simultaneously to the SSL2 (for audio monitoring) and BlackHole 2ch (for internal virtual routing).
-4.  **Network to Broadcast:** NDI Scan Converter captures the audio from the BlackHole 2ch "virtual cable" and broadcasts it over the static LAN to the Windows PC, where vMix ingests it as an NDI audio source.
+4.  **Network to Broadcast:** NDI Scan Converter captures the audio from the BlackHole 2ch "virtual cable" and broadcasts it over the static LAN to the Windows PC, where vMix ingests it as an NDI audio source. Do note that this will include **all** audio from the Mac Mini.
 
 ## 3. Initial Technical Setup
 
