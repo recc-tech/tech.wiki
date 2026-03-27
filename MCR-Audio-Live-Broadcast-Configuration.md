@@ -7,8 +7,6 @@
 | **Network Switch** | Netgear GS728TPP (Managed Gigabit PoE+) |
 | **IP Allocation** | Static IP addressing across all A/V nodes |
 | **A/V Sync Offset** | Unimplemented |
-| **Logic Pro OS** | macOS |
-| **vMix Host OS** | Windows 10 |
 
 ## 2. Signal Flow
 
