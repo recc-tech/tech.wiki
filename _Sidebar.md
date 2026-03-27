@@ -25,6 +25,10 @@
     - [[Copying the Vimeo Link to Church Online Platform]]
     - [[Deleting Outdated Assets on Planning Center Online]]
 
+## 🔈 MCR Audio
+
+- [[MCR Audio Live Broadcast Configuration]]
+
 ## 💻 FOH Visuals
 
 - [[Overview|FOH Visuals Overview]]
