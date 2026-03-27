@@ -23,7 +23,7 @@ This section details the one-time routing configuration performed on the Mac Min
 
 ### A. macOS Audio MIDI Setup
 1. Launch **Audio MIDI Setup** (Applications > Utilities).
-2. Click the **[ + ]** icon and select **Create Multi-Output Device**.
+2. Click the **[ + ]** icon and select **Create Multi-Device Output**.
 3. Rename the device to **Broadcast Splitter**.
 4. Check the "Use" boxes for both the **SSL2** and **BlackHole 2ch**.
 5. Set the **Master Device** dropdown to the **SSL2**.
