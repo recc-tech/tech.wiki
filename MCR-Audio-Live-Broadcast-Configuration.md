@@ -3,7 +3,7 @@
 | Component | Specification / Assignment |
 | :--- | :--- |
 | **Sample Rate** | 48kHz (Strictly locked across all hardware and software) |
-| **Buffer Size** | 128 Samples (Variable subject to integration testing) |
+| **Buffer Size** | 128 Samples |
 | **Network Switch** | Netgear GS728TPP (Managed Gigabit PoE+) |
 | **IP Allocation** | Static IP addressing across all A/V nodes |
 | **A/V Sync Offset** | Unimplemented |
