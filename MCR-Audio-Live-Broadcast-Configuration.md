@@ -40,7 +40,7 @@ This section details the one-time routing configuration performed on the Mac Min
 ### B. Logic Pro Configuration
 1. Open the preconfigured Logic Pro template.
 2. Navigate to **Logic Pro > Settings > Audio > Devices**.
-3. Verify the **Input Device** is set to the M32C (**DN32USB**).
+3. Set the **Input Device** to **DN32-USB** (the M32C console).
 4. Set the **Output Device** to the **Broadcast Splitter** Multi-Device Output.
 5. Define the **I/O Buffer Size** to **128 Samples**.
 6. Navigate to the **General** tab within Audio Settings.
