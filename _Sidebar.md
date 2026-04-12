@@ -37,6 +37,7 @@
 - [[ProPresenter Cheat Sheet]]
 - [[Setting the Appearance of ProPresenter Content (Looks and Themes)]]
 - [[Convert .pptx, .pdf files to Individuated .png Images Using Poppler]]
+- [[Downloading YouTube Videos|Using youtube dl]]
 
 ## 🍝 Community Hall
 
