@@ -49,6 +49,12 @@ yt-dlp -f "bestvideo[ext=mp4]+bestaudio[ext=m4a]/best[ext=mp4]/best" -o "D:\User
 yt-dlp -f "bestvideo[ext=mp4]+bestaudio[ext=m4a]/best[ext=mp4]/best" -o "~/Documents/yt-dlp/%(title)s.%(ext)s" "[URL]"
 ```
 
+To download only part of a video, add the `--download-sections` argument. For example, to download only the first 20 seconds, run
+
+```bash
+yt-dlp -f "bestvideo[ext=mp4]+bestaudio[ext=m4a]/best[ext=mp4]/best" -o "~/Documents/yt-dlp/%(title)s.%(ext)s" "[URL]" --download-sections '*0-20'
+```
+
 ---
 
 ## Command Breakdown
