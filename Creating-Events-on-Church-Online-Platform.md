@@ -14,7 +14,8 @@ This article is meant to structure the creation of new events on Church Online P
 2. Next to the event you want to check, click "Add Content" or "Edit Content".
 
 3. Set up the event as follows.
-![COP Main Service](https://github.com/user-attachments/assets/c09288db-2385-4e7d-9426-7db7be8b1620)
+![COP Main Service](https://github.com/user-attachments/assets/faec6994-5423-4031-a12c-f2c137adce6c)
+
 
 > :warning: __Important!__  \
 > When you define before and after event times for when public chat is active, those values shift the start and end time of the event by the value defined. For example, a 10:05 start time becomes 10:00. 
