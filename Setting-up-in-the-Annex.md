@@ -15,7 +15,9 @@ This page outlines the procedure for setting up tech for content playback for Ch
 
 ## Steps
 
-1. Copy the Kids Connection video file to the laptop using a USB drive. There is a dedicated drive always available for this purpose at the MCR Visuals workstation plugged into a USB hub.
+1. If the Kids Connection video is available on Planning Center Services, copy it to the laptop.
+    - As of September 2026, the video may not be on Planning Center. In this case, still follow the rest of these steps because the teacher may be able to find the video directly using the laptop.
+    - There is a dedicated drive always available for this purpose at the MCR Visuals workstation plugged into a USB hub.
 2. Bring the laptop to the Annex.
 3. Set up the laptop and monitor:
     1. Plug in the extension cord that supplies power to the monitor.
