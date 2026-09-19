@@ -15,14 +15,11 @@
     - [[BirdDog Auto Tracking]]
 - Before the gathering:
     - [[Generating Backup Slides]]
-    - [[Creating Events on Church Online Platform]]
     - [[Creating Events on BoxCast|Creating Live Events on BoxCast]]
-    - [[Publishing Sermon Notes to Church Online Platform]]
     - [[Setting up Tech in the Annex for Children's Ministry|Setting up in the Annex]]
     - [[Downloading Videos With youtube-dl|Using youtube-dl]]
 - After the gathering:
     - [[Using the MCR Teardown Script|MCR Teardown Script]]
-    - [[Copying the Vimeo Link to Church Online Platform]]
     - [[Deleting Outdated Assets on Planning Center Online]]
 
 ## 🔈 MCR Audio
@@ -42,3 +39,9 @@
 ## 🍝 Community Hall
 
 - [[Community Hall Sound Setup]]
+
+## :card_file_box: Archive
+
+- [[Creating Events on Church Online Platform]]
+- [[Publishing Sermon Notes to Church Online Platform]]
+- [[Copying the Vimeo Link to Church Online Platform]]
