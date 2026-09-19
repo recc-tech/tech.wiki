@@ -1,7 +1,7 @@
 ## Table of Contents
 
 - [Opening Last Week's Preset](#opening-last-weeks-preset)
-- [Updating the Kids Video or Announcements Video](#updating-the-kids-video-or-announcements-video)
+- [Updating the Announcements Video](#updating-the-announcements-video)
 - [Restarting a Video](#restarting-a-video)
 - [Editing Titles](#editing-titles)
 
@@ -18,7 +18,7 @@
 4. Choose the "Open" option.
 ![vMix Open (2)](https://github.com/recc-tech/tech/assets/104727978/6333861e-2d08-4d46-adb7-e7b530e388af)
 
-## Updating the Kids Video or Announcements Video
+## Updating the Announcements Video
 
 1. Go to the "Videos" category in vMix.
 2. Right-click the input to update.
