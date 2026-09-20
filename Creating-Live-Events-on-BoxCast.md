@@ -3,7 +3,7 @@
 1. Navigate to BoxCast's scheduling page (https://dashboard.boxcast.com/schedule/broadcast). This is found in the sidebar, underneath "Broadcasts." If prompted, select "Standard Scheduling."
 2. Select **Recurring Series**.
 3. Set the Start Date of the event. Typically, this will be a Sunday. Click on the calendar icon to open a date picker. 
-4. Set the Start Time to **10:25 AM**.
+4. Set the Start Time to **10:20 AM**. ( :warning: The image is out of date; please use 10:20 AM :warning: )
 5. Set the End Time to **1:00 PM**. ( :warning: The image is out of date; please use 1:00 PM :warning: )
 6. Select a Recurrence Pattern that is _weekly_ and lasts about two months.
 7. Name the event.
