@@ -14,7 +14,6 @@
     - [[BirdDog Web Controller]]
     - [[BirdDog Auto Tracking]]
 - Before the gathering:
-    - [[Generating Backup Slides]]
     - [[Creating Events on BoxCast|Creating Live Events on BoxCast]]
     - [[Setting up Tech in the Annex for Children's Ministry|Setting up in the Annex]]
     - [[Downloading Videos With youtube-dl|Using youtube-dl]]
@@ -45,3 +44,4 @@
 - [[Creating Events on Church Online Platform]]
 - [[Publishing Sermon Notes to Church Online Platform]]
 - [[Copying the Vimeo Link to Church Online Platform]]
+- [[Generating Backup Slides]]
