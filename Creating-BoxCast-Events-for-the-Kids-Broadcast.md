@@ -1,7 +1,7 @@
 ## Introduction
 
 This article is meant to structure the creation of new live events on BoxCast for the kids' program.
-To create events for the main broadcast, see [[Creating Events on BoxCast]].
+To create events for the main broadcast, see [[Creating Live Events on BoxCast]].
 
 ## Creating Events for the Kids' Program (or Other Events Primarily Featuring Copyrighted Material)
 
