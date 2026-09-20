@@ -45,3 +45,4 @@
 - [[Publishing Sermon Notes to Church Online Platform]]
 - [[Copying the Vimeo Link to Church Online Platform]]
 - [[Generating Backup Slides]]
+- [[Creating BoxCast Events for the Kids Broadcast]]
