@@ -12,10 +12,10 @@ Therefore, we must regularly delete assets that are no longer needed.
 
 ## Deleting a File
 
-> :warning: IMPORTANT :warning:
+> [!WARNING]
 >
 > Before deleting, carefully check that the file is indeed outdated!
-> To be safe, it doesn't hurt to wait a few weeks before deleting a file (e.g., delete last month's kids videos but leave the most recent ones).
+> When in doubt, leave the file on Planning Center for a few more weeks.
 
 1. Hover over the filename.
 2. Click the pencil icon.
