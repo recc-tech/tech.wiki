@@ -9,6 +9,7 @@
 - [[Troubleshooting|MCR Visuals Troubleshooting]]
 - Tools:
     - [[vMix Reference]]
+    - [[vMix MultiCorder Settings]]
     - [[X-keys Reference]]
     - [[NDI Controller Reference]]
     - [[BirdDog Web Controller]]
