@@ -21,6 +21,7 @@
 - After the gathering:
     - [[Using the MCR Teardown Script|MCR Teardown Script]]
     - [[Deleting Outdated Assets on Planning Center Online]]
+    - [Handling the MultiCorder Recording](https://github.com/recc-tech/tech/wiki/vMix-MultiCorder-Settings#after-the-service)
 
 ## 🔈 MCR Audio
 
