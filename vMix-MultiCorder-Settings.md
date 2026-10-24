@@ -1,13 +1,17 @@
 ## Introduction
 
 This page documents the settings for the vMix MultiCorder.
-The MultiCorder is used to get an uninterrupted video of Pastor Lorenzo during the sermon, without the sermon slides.
-This is used by the social media team when looking for clips from the service.
 
-Before the service, ensure the settings match the image below.
-It should not be necessary to start the MultiCorder manually; it should happen automatically when the announcements video starts.
+The social media team needs clips of Pastor Lorenzo from the sermon.
+However, the main recording (of the "Output" screen in vMix) is frequently interrupted by full-screen slides.
+The MultiCorder feature lets us capture an uninterrupted recording of camera 4.
 
 ## Settings
+
+Before the service, ensure the settings match the image below.
+
+> [!NOTE]
+> It is not necessary to start the MultiCorder manually; it should happen automatically when the announcements video starts.
 
 > [!IMPORTANT]
 >
