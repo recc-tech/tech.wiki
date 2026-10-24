@@ -18,3 +18,13 @@ Before the service, ensure the settings match the image below.
 > Ensure the "Record NDI in original MOV format" option is *disabled* (as shown in the image).
 
 <img width="737" height="550" alt="MultiCorder_Settings" src="https://github.com/user-attachments/assets/e02de0bf-6998-4af9-b0ba-758396e2766a" />
+
+## After the Service
+
+After the service, trim the MultiCorder recording.
+The recording is in the folder shown above (D:\Users\Tech\Documents\vMixStorage).
+It can be trimmed using the Photos app.
+
+Upload the trimmed video to the shared Google Drive account (tech@riverschurch.ca).
+Place the video in the MultiCorder folder.
+Also, delete last week's recording to save space.
