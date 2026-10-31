@@ -21,10 +21,27 @@ Before the service, ensure the settings match the image below.
 
 ## After the Service
 
-After the service, trim the MultiCorder recording.
-The recording is in the folder shown above (D:\Users\Tech\Documents\vMixStorage).
-It can be trimmed using the Photos app.
+After the service, trim the MultiCorder recording, upload it to Google Drive, and share the file with Dei.
 
-Upload the trimmed video to the shared Google Drive account (tech@riverschurch.ca).
-Place the video in the MultiCorder folder.
-Also, delete last week's recording to save space.
+### Trimming the Video
+
+1. In File Explorer, navigate to the folder shown in [the settings page](#settings) (D:\Users\Tech\Documents\vMixStorage).
+2. Right-click today's recording and select "Open with > Microsoft Photos".
+3. In the Photos app, click the "Trim" button (at the top-left corner of the app).
+4. Trim the video to just the sermon. Remove everything else, even the worship segments.
+5. Save the result. The default filename (the original filename with " - Trim" at the end) should be fine.
+
+### Uploading to Google Drive and Sharing
+
+1. Open [Google Drive](https://drive.google.com/). The shared tech account (tech@riverschurch.ca) should already be logged in.
+2. In Google Drive, navigate to the "MultiCorder" folder.
+3. Drag the trimmed file from File Explorer to Google Drive.
+4. Delete last week's recording.
+
+### Sharing with David
+
+1. David's email address can be found on [Planning Center People](https://services.planningcenteronline.com/people/AC136098126/scheduling).
+2. In Google Drive, right-click the file and select "Share".
+3. Enter David's email address.
+4. Ensure the "Notify people" box is checked.
+5. Click "Send".
