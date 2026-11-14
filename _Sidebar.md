@@ -36,6 +36,7 @@
 - [[Setting the Appearance of ProPresenter Content (Looks and Themes)]]
 - [[Convert .pptx, .pdf files to Individuated .png Images Using Poppler]]
 - [[Downloading YouTube Videos|Using youtube dl]]
+- [[Bilingual Lyrics]]
 
 ## 🍝 Community Hall
 
