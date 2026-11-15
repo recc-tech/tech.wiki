@@ -2,7 +2,7 @@ This page explains the process for creating bilingual slides in ProPresenter.
 Each slide will have the French text above and the English text below.
 For example:
 
-<img width="100%" alt="ProPresenter screenshot showing bilingual slides" src="https://github.com/user-attachments/assets/b15c6fd7-352c-4330-865f-932636acc693" />
+<img width="100%" alt="Screenshot 2026-11-14 at 19 42 36" src="https://github.com/user-attachments/assets/91cacab0-b27e-4d37-b0f6-eceb95d3c3de" />
 
 ## Input
 
@@ -100,3 +100,15 @@ Je désire te voir
     5. etc.
 
 <img width="100%" alt="Screenshot 2026-11-14 at 19 24 10" src="https://github.com/user-attachments/assets/d404d587-9949-41fc-97a3-6533d41dc4e4" />
+
+6. Put your cursor at the beginning of slide 2 and hit backspace. This should combine slides 1 and 2. Repeat for each pair of slides. After this, every slide should have both languages.
+
+<img width="100%" alt="Screenshot 2026-11-14 at 19 33 36" src="https://github.com/user-attachments/assets/fbcd235a-a979-4eb0-ba3c-e775c564af10" />
+
+7. Apply the "Final" theme slide to every slide.
+
+<img width="100%" alt="Screenshot 2026-11-14 at 19 41 13" src="https://github.com/user-attachments/assets/2299a360-6388-4ed6-852b-02f6447be157" />
+
+You should now have bilingual slides all ready to go!
+
+<img width="100%" alt="Screenshot 2026-11-14 at 19 42 36" src="https://github.com/user-attachments/assets/91cacab0-b27e-4d37-b0f6-eceb95d3c3de" />
