@@ -99,4 +99,4 @@ Je désire te voir
     4. slide 4 has English text,
     5. etc.
 
-<img width="1919" height="1080" alt="Screenshot 2026-11-14 at 19 24 10" src="https://github.com/user-attachments/assets/d404d587-9949-41fc-97a3-6533d41dc4e4" />
+<img width="100%" alt="Screenshot 2026-11-14 at 19 24 10" src="https://github.com/user-attachments/assets/d404d587-9949-41fc-97a3-6533d41dc4e4" />
