@@ -1,10 +1,11 @@
 This page explains the process for creating bilingual slides in ProPresenter.
 Each slide will have the French text above and the English text below.
-For example:
+
+## Example Output
 
 <img width="100%" alt="Screenshot 2026-11-14 at 19 42 36" src="https://github.com/user-attachments/assets/91cacab0-b27e-4d37-b0f6-eceb95d3c3de" />
 
-## Input
+## Example Input
 
 Start by getting the lyrics into a single text file, with the full English version followed by the full French version.
 
