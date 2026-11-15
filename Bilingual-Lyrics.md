@@ -88,5 +88,15 @@ Je désire te voir
 
 4. Correct the groups (chorus, bridge, etc.)
     1. Right-click > Group.
+    2. This is important because the Reflow editor doesn't allow merging slides across groups.
 
+<img width="100%" alt="Screenshot 2026-11-14 at 19 20 47" src="https://github.com/user-attachments/assets/c90b8572-2a7a-4ec9-ac06-49c9566689c1" />
 
+5. In the Reflow editor, you should now see that
+    1. slide 1 is blank,
+    2. slide 2 has English text,
+    3. slide 3 is blank,
+    4. slide 4 has English text,
+    5. etc.
+
+<img width="1919" height="1080" alt="Screenshot 2026-11-14 at 19 24 10" src="https://github.com/user-attachments/assets/d404d587-9949-41fc-97a3-6533d41dc4e4" />
