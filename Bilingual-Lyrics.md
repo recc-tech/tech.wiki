@@ -113,3 +113,7 @@ Je désire te voir
 You should now have bilingual slides all ready to go!
 
 <img width="100%" alt="Screenshot 2026-11-14 at 19 42 36" src="https://github.com/user-attachments/assets/91cacab0-b27e-4d37-b0f6-eceb95d3c3de" />
+
+## Explanation
+
+<img width="100%" alt="bilingual-lyrics" src="https://github.com/user-attachments/assets/40723871-6886-4e63-b1d2-6f7cd3d484b1" />
