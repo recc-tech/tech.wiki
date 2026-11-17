@@ -116,4 +116,4 @@ You should now have bilingual slides all ready to go!
 
 ## Explanation
 
-<img width="100%" alt="bilingual-lyrics" src="https://github.com/user-attachments/assets/6f0439aa-9f9a-492f-8104-73c88203b8cd" />
+<img width="100%" alt="bilingual-lyrics" src="https://github.com/user-attachments/assets/b64eaa86-f846-4e4a-addb-cec62dc03a7c" />
