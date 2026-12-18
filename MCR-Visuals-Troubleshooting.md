@@ -31,7 +31,9 @@ If even the web interface is unavailable, try restarting the cameras. This can b
 
 #### Other Tools
 
-The NDI Analysis program can be used to debug camera issues. In NDI Analysis, run the command `NDIAnalysis.exe /find` to get the name for each source and then run `NDIAnalysis.exe /source:"SOURCE"` (e.g., `NDIAnalysis.exe /source:"CAM-LEFT (CAM)"`) to get diagnostic information.
+The NDI Studio Monitor desktop app lists available NDI sources. Use this to check whether the camera is visible on the network.
+
+The NDI Analysis program can also be used to debug camera issues. In NDI Analysis, run the command `NDIAnalysis.exe /find` to get the name for each source and then run `NDIAnalysis.exe /source:"SOURCE"` (e.g., `NDIAnalysis.exe /source:"CAM-LEFT (CAM)"`) to get diagnostic information.
 
 ## The video from the PTZ cameras is laggy
 
