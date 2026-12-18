@@ -24,6 +24,11 @@ Otherwise, a web interface is available for each camera. This can be reached by 
 
 First try restarting the video feed by clicking "RESTART VIDEO." If this does not work, try rebooting the entire camera by clicking "REBOOT DEVICE."
 
+If even the web interface is unavailable, try restarting the cameras. This can be done by unplugging the corresponding Ethernet cable in the MCR network cabinet. (The cameras receive power over Ethernet).
+
+> [!WARNING]
+> The Ethernet cable labeled "CAMGAUCHE" actually corresponds to cam-left (cam 3) in vMix. Likewise, the cable labeled "CAMDROITE" corresponds to cam-right (cam 2) in vMix.
+
 #### Other Tools
 
 The NDI Analysis program can be used to debug camera issues. In NDI Analysis, run the command `NDIAnalysis.exe /find` to get the name for each source and then run `NDIAnalysis.exe /source:"SOURCE"` (e.g., `NDIAnalysis.exe /source:"CAM-LEFT (CAM)"`) to get diagnostic information.
